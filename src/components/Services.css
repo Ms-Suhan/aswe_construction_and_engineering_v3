@@ -278,3 +278,48 @@
     transition: none;
   }
 }
+
+
+/* Premium service row interactions */
+
+.service-main h3 {
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.3s ease;
+}
+
+.service-item:hover .service-main h3 {
+  transform: translateX(8px);
+}
+
+.service-number,
+.service-category {
+  transition: color 0.35s ease;
+}
+
+.service-item:hover .service-number,
+.service-item:hover .service-category {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.service-arrow {
+  display: inline-block;
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.3s ease;
+}
+
+.service-item:hover .service-arrow {
+  transform: translate(5px, -5px);
+  color: #ffffff;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .service-main h3,
+  .service-number,
+  .service-category,
+  .service-arrow {
+    transition: none;
+  }
+}

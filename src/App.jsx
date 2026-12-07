@@ -26,8 +26,8 @@ function App() {
    <ContactCTA/>
    <Footer/>
    </>
-  
-  )
+    
+  ) 
 }
-
+   
 export default App

@@ -1,0 +1,15 @@
+
+
+.site-arrow {
+  display: inline-block;
+  object-fit: contain;
+  flex-shrink: 0;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Reusable hover movement */
+a:hover .site-arrow,
+button:hover .site-arrow,
+.arrow-hover:hover .site-arrow {
+  transform: translate(4px, -4px);
+}

@@ -1,3 +1,217 @@
+/**/
+/* .company-history { */
+/*   width: 100%; */
+/*   padding: 120px clamp(20px, 7vw, 110px); */
+/*   background: #080808; */
+/*   color: #fff; */
+/* } */
+/**/
+/* .company-history-container { */
+/*   max-width: 1400px; */
+/*   width: 100%; */
+/*   margin: 0 auto; */
+/**/
+/*   display: grid; */
+/*   grid-template-columns: 1fr 1fr; */
+/*   column-gap: 100px; */
+/* } */
+/**/
+/* /* Heading */ */
+/**/
+/* .history-heading { */
+/*   position: sticky; */
+/*   top: 100px; */
+/*   align-self: start; */
+/* } */
+/**/
+/* .history-eyebrow { */
+/*   display: block; */
+/*   margin-bottom: 25px; */
+/**/
+/*   font-family: "Inter", sans-serif; */
+/*   font-size: 10px; */
+/*   font-weight: 600; */
+/*   letter-spacing: 2.5px; */
+/**/
+/*   color: rgba(255, 255, 255, 0.45); */
+/* } */
+/**/
+/* .history-heading h2 { */
+/*   font-family: "Manrope", sans-serif; */
+/*   font-size: clamp(40px, 5vw, 65px); */
+/*   font-weight: 800; */
+/*   line-height: 1.08; */
+/*   letter-spacing: -2.8px; */
+/**/
+/*   color: #f2f2f2; */
+/* } */
+/**/
+/* /* Timeline */ */
+/**/
+/* .history-timeline { */
+/*   position: relative; */
+/*   border-left: 1px solid rgba(255, 255, 255, 0.2); */
+/* } */
+/**/
+/* .history-item { */
+/*   position: relative; */
+/*   min-height: 185px; */
+/*   padding: 0 0 55px 35px; */
+/* } */
+/**/
+/* .history-item:last-child { */
+/*   padding-bottom: 0; */
+/* } */
+/**/
+/* /* Timeline marker */ */
+/**/
+/* .history-marker { */
+/*   position: absolute; */
+/*   left: -5px; */
+/*   top: 5px; */
+/* } */
+/**/
+/* .history-marker > span { */
+/*   position: absolute; */
+/*   left: -42px; */
+/*   top: -1px; */
+/**/
+/*   font-family: "Inter", sans-serif; */
+/*   font-size: 9px; */
+/*   color: rgba(255, 255, 255, 0.4); */
+/* } */
+/**/
+/* .history-dot { */
+/*   width: 9px; */
+/*   height: 9px; */
+/**/
+/*   border-radius: 50%; */
+/*   background: #fff; */
+/* } */
+/**/
+/* /* Timeline content */ */
+/**/
+/* .history-year { */
+/*   font-family: "Inter", sans-serif; */
+/*   font-size: 11px; */
+/*   font-weight: 600; */
+/*   letter-spacing: 2px; */
+/**/
+/*   color: rgba(255, 255, 255, 0.5); */
+/* } */
+/**/
+/* .history-content h3 { */
+/*   margin-top: 17px; */
+/**/
+/*   font-family: "Manrope", sans-serif; */
+/*   font-size: clamp(22px, 2.5vw, 30px); */
+/*   font-weight: 700; */
+/*   letter-spacing: -1px; */
+/**/
+/*   color: #f5f5f5; */
+/* } */
+/**/
+/* .history-content p { */
+/*   max-width: 430px; */
+/*   margin-top: 13px; */
+/**/
+/*   font-family: "Inter", sans-serif; */
+/*   font-size: 13px; */
+/*   line-height: 1.9; */
+/**/
+/*   color: rgba(255, 255, 255, 0.58); */
+/* } */
+/**/
+/* /* Bottom */ */
+/**/
+/* .history-bottom { */
+/*   grid-column: 1 / -1; */
+/**/
+/*   display: flex; */
+/*   justify-content: space-between; */
+/**/
+/*   margin-top: 65px; */
+/*   padding-top: 22px; */
+/**/
+/*   border-top: 1px solid rgba(255, 255, 255, 0.15); */
+/**/
+/*   font-family: "Inter", sans-serif; */
+/*   font-size: 8px; */
+/*   letter-spacing: 1.4px; */
+/**/
+/*   color: rgba(255, 255, 255, 0.35); */
+/* } */
+/**/
+/* /* Tablet */ */
+/**/
+/* @media (max-width: 900px) { */
+/*   .company-history { */
+/*     padding: 90px 35px; */
+/*   } */
+/**/
+/*   .company-history-container { */
+/*     column-gap: 45px; */
+/*   } */
+/**/
+/*   .history-heading h2 { */
+/*     font-size: 43px; */
+/*     letter-spacing: -2px; */
+/*   } */
+/* } */
+/**/
+/* /* Mobile */ */
+/**/
+/* @media (max-width: 600px) { */
+/*   .company-history { */
+/*     padding: 75px 22px; */
+/*   } */
+/**/
+/*   .company-history-container { */
+/*     display: block; */
+/*   } */
+/**/
+/*   .history-heading { */
+/*     position: static; */
+/*     margin-bottom: 55px; */
+/*   } */
+/**/
+/*   .history-heading h2 { */
+/*     font-size: clamp(38px, 10vw, 52px); */
+/*     letter-spacing: -2px; */
+/*   } */
+/**/
+/*   .history-item { */
+/*     min-height: 170px; */
+/*     padding-left: 30px; */
+/*     padding-bottom: 40px; */
+/*   } */
+/**/
+/*   .history-content h3 { */
+/*     font-size: 23px; */
+/*   } */
+/**/
+/*   .history-content p { */
+/*     font-size: 12px; */
+/*     line-height: 1.8; */
+/*   } */
+/**/
+/*   .history-bottom { */
+/*     margin-top: 45px; */
+/*     gap: 15px; */
+/*     font-size: 7px; */
+/*   } */
+/* } */
+/**/
+/* @media (prefers-reduced-motion: reduce) { */
+/*   .company-history * { */
+/*     scroll-behavior: auto; */
+/*   } */
+/* } */
+/**/
+/**/
+
+
+
 
 .company-history {
   width: 100%;
@@ -78,7 +292,7 @@
 
   font-family: "Inter", sans-serif;
   font-size: 9px;
-  color: rgba(255, 255, 255, 0.4);
+  color: #555;
 }
 
 .history-dot {
@@ -86,7 +300,7 @@
   height: 9px;
 
   border-radius: 50%;
-  background: #fff;
+  background: #555;
 }
 
 /* Timeline content */
@@ -97,7 +311,7 @@
   font-weight: 600;
   letter-spacing: 2px;
 
-  color: rgba(255, 255, 255, 0.5);
+  color: #666;
 }
 
 .history-content h3 {
@@ -108,7 +322,7 @@
   font-weight: 700;
   letter-spacing: -1px;
 
-  color: #f5f5f5;
+  color: #666;
 }
 
 .history-content p {
@@ -119,7 +333,7 @@
   font-size: 13px;
   line-height: 1.9;
 
-  color: rgba(255, 255, 255, 0.58);
+  color: #666;
 }
 
 /* Bottom */
@@ -205,5 +419,237 @@
 @media (prefers-reduced-motion: reduce) {
   .company-history * {
     scroll-behavior: auto;
+  }
+}
+
+.company-history {
+  width: 100%;
+  padding: 120px clamp(20px, 7vw, 110px);
+  background: #080808;
+  color: #fff;
+}
+
+.company-history-container {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 100px;
+}
+
+/* Heading */
+
+.history-heading {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+}
+
+.history-eyebrow {
+  display: block;
+  margin-bottom: 25px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.history-heading h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2.8px;
+
+  color: #f2f2f2;
+}
+
+/* Timeline */
+
+.history-timeline {
+  position: relative;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.history-item {
+  position: relative;
+  min-height: 185px;
+  padding: 0 0 55px 35px;
+}
+
+.history-item:last-child {
+  padding-bottom: 0;
+}
+
+/* Timeline marker */
+
+.history-marker {
+  position: absolute;
+  left: -5px;
+  top: 5px;
+}
+
+.history-marker > span {
+  position: absolute;
+  left: -42px;
+  top: -1px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  color: #555;
+}
+
+.history-dot {
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+  background: #555;
+}
+
+/* Timeline content */
+
+.history-year {
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+
+  color: #666;
+}
+
+.history-content h3 {
+  margin-top: 17px;
+
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(22px, 2.5vw, 30px);
+  font-weight: 700;
+  letter-spacing: -1px;
+
+  color: #666;
+}
+
+.history-content p {
+  max-width: 430px;
+  margin-top: 13px;
+
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  line-height: 1.9;
+
+  color: #666;
+}
+
+/* Bottom */
+
+.history-bottom {
+  grid-column: 1 / -1;
+
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 65px;
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+  font-family: "Inter", sans-serif;
+  font-size: 8px;
+  letter-spacing: 1.4px;
+
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .company-history {
+    padding: 90px 35px;
+  }
+
+  .company-history-container {
+    column-gap: 45px;
+  }
+
+  .history-heading h2 {
+    font-size: 43px;
+    letter-spacing: -2px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .company-history {
+    padding: 75px 22px;
+  }
+
+  .company-history-container {
+    display: block;
+  }
+
+  .history-heading {
+    position: static;
+    margin-bottom: 55px;
+  }
+
+  .history-heading h2 {
+    font-size: clamp(38px, 10vw, 52px);
+    letter-spacing: -2px;
+  }
+
+  .history-item {
+    min-height: 170px;
+    padding-left: 30px;
+    padding-bottom: 40px;
+  }
+
+  .history-content h3 {
+    font-size: 23px;
+  }
+
+  .history-content p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .history-bottom {
+    margin-top: 45px;
+    gap: 15px;
+    font-size: 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .company-history * {
+    scroll-behavior: auto;
+  }
+}
+
+
+
+/* Individual word scroll animation */
+
+.history-word {
+  display: inline-block;
+  color: #666666;
+  will-change: color;
+}
+
+/* Prevent CSS transitions from interfering with GSAP */
+
+.history-word {
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .history-word {
+    color: #ffffff;
+    will-change: auto;
   }
 }
