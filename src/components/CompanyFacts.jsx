@@ -1,10 +1,12 @@
 
+
 import React, { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import "./CompanyFacts.css";
 import Arrow from "./Arrow";
+
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const companyFacts = [
@@ -36,8 +38,6 @@ const CompanyFacts = () => {
   useGSAP(
     () => {
       const counters = gsap.utils.toArray(".fact-count");
-
-      // Respect reduced-motion preferences
       const media = gsap.matchMedia();
 
       media.add(
@@ -71,17 +71,24 @@ const CompanyFacts = () => {
               duration: 1.8,
               ease: "power2.out",
               snap: { value: 1 },
+
               onUpdate: () => {
-                counter.textContent =
-                  Math.round(progress.value).toLocaleString("en-IN") +
-                  suffix;
+                const roundedValue = Math.round(progress.value);
+
+                // Keep 2009 without commas
+                const formattedValue =
+                  target === 2009
+                    ? roundedValue.toString()
+                    : roundedValue.toLocaleString("en-IN");
+
+                counter.textContent = formattedValue + suffix;
               },
             });
           });
         }
       );
 
-      // Clean up media-query animations
+      // Clean up animations
       return () => media.revert();
     },
     { scope: sectionRef }
@@ -98,7 +105,9 @@ const CompanyFacts = () => {
                 data-value={fact.value}
                 data-suffix={fact.suffix}
               >
-                {fact.value.toLocaleString("en-IN") + fact.suffix}
+                {fact.value === 2009
+                  ? fact.value.toString() + fact.suffix
+                  : fact.value.toLocaleString("en-IN") + fact.suffix}
               </span>
             </h2>
 
