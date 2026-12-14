@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import "./Hero.css";
+import Logo3D from "./Logo3D";
 
 gsap.registerPlugin(useGSAP);
 
@@ -88,7 +89,7 @@ const Hero = () => {
     };
   }, []);
 
-  // Original GSAP entrance animations
+  // GSAP entrance animations
   useGSAP(
     () => {
       const mm = gsap.matchMedia();
@@ -103,9 +104,7 @@ const Hero = () => {
         // Background video cinematic zoom
         timeline.fromTo(
           ".hero-video",
-          {
-            scale: 1.12,
-          },
+          { scale: 1.12 },
           {
             scale: 1,
             duration: 2.5,
@@ -125,7 +124,7 @@ const Hero = () => {
           0.2
         );
 
-        // Desktop navigation stagger
+        // Desktop navigation
         timeline.from(
           ".hero-nav a",
           {
@@ -137,7 +136,7 @@ const Hero = () => {
           0.4
         );
 
-        // Mobile hamburger entrance
+        // Mobile hamburger
         timeline.from(
           ".hamburger",
           {
@@ -148,27 +147,48 @@ const Hero = () => {
           0.5
         );
 
-        // Heading lines enter one by one
+        // 3D logo and ASWE text
         timeline.from(
-          ".hero-content h1 span",
+          ".hero-logo",
           {
-            y: 65,
+            y: 35,
             opacity: 0,
+            scale: 0.9,
             duration: 1,
-            stagger: 0.2,
           },
-          0.65
+          0.55
         );
 
-        // Description entrance
         timeline.from(
-          ".hero-content p",
+          ".aswe-logo-name",
           {
             y: 25,
             opacity: 0,
             duration: 0.8,
           },
-          "-=0.45"
+          0.85
+        );
+
+        // Heading
+        timeline.from(
+          ".hero-content h1",
+          {
+            y: 35,
+            opacity: 0,
+            duration: 0.9,
+          },
+          1.1
+        );
+
+        // Description
+        timeline.from(
+          ".hero-content p",
+          {
+            y: 20,
+            opacity: 0,
+            duration: 0.8,
+          },
+          1.3
         );
       });
 
@@ -228,6 +248,7 @@ const Hero = () => {
 
         {/* Mobile hamburger */}
         <button
+          type="button"
           className={`hamburger ${menuOpen ? "active" : ""}`}
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label={menuOpen ? "Close menu" : "Open menu"}
@@ -274,16 +295,30 @@ const Hero = () => {
 
       {/* Hero content */}
       <div className="hero-content">
+
+        {/* 3D Logo */}
+        <div className="hero-logo">
+          <Logo3D width={320} />
+        </div>
+
+        {/* ASWE Brand Name */}
+        <h2 className="aswe-logo-name">
+          ASWE
+        </h2>
+
+        {/* Main Heading */}
         <h1>
-          <span>We build the structures</span>
-          <span>Bengaluru stands on.</span>
+          "Serving To{" "}
+          <span className="golden">Grow.</span>{" "}
+          Growing To{" "}
+          <span className="golden">Serve.</span>
         </h1>
 
+        {/* Subtitle */}
         <p>
-          Civil construction and engineering for technology campuses,
-          hospitals and commercial landmarks delivered with
-          disciplined planning, safe execution and exacting finishes.
+          We Build Structures, India Stands On.
         </p>
+
       </div>
     </section>
   );

@@ -16,18 +16,18 @@ const companyFacts = [
     description: "Civil execution projects completed",
   },
   {
-    value: 2009,
+    value: 2016,
     suffix: "",
     description: "Founded by four engineers",
   },
   {
-    value: 80000,
-    suffix: " sq ft",
+    value: 178000,
+    suffix: "sq ft",
     description: "Largest pharma expansion",
   },
   {
-    value: 33,
-    suffix: " years",
+    value: 35,
+    suffix: "+ years",
     description: "Senior project leadership experience",
   },
 ];
@@ -77,7 +77,7 @@ const CompanyFacts = () => {
 
                 // Keep 2009 without commas
                 const formattedValue =
-                  target === 2009
+                  target === 2016
                     ? roundedValue.toString()
                     : roundedValue.toLocaleString("en-IN");
 

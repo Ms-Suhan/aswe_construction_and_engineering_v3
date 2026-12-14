@@ -142,36 +142,54 @@ import Arrow from "./Arrow";
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const services = [
+ 
   {
     number: "01",
-    category: "DESIGN",
-    title: "Structural design engineering",
+    category: "BUILD",
+    title: "Civil Construction",
     description:
-      "Structural steel and RCC design to Indian, British and European standards for power plants, commercial, industrial, educational and residential structures.",
+      "Commercial, Water Parks, Amuzement Parks, PEB Sheds, Effluent & Sewage Treatment Plants.",
+
+    scope: (
+      <>
+        Commercial, Industrial and Pharma
+        <br />
+        MEP via associate consultants
+      </>
+    ),
+  },
+
+  {
+    number: "03",
+    category: "DESIGN",
+    title: "Structural Design Engineering",
+    description:
+      "Structural steel and RCC design to Indian, British and American standards for  commercial, industrial, educational and residential structures.",
     scope: (
       <>
         RCC
         <br />
-        Structural steel to IS, BS and EN
+        Structural Steel to IS, BIS and AISC
       </>
     ),
   },
-  {
+    {
     number: "02",
     category: "DETAIL",
-    title: "Structural detailing",
+    title: "Structural Stability, Assesment & Feasability Study of Buildings",
     description:
       "RCC detailing and drawing development in AutoCAD to Indian and international standards.",
     scope: (
       <>
-        Reinforcement detailing
+        Structural Detailing
         <br />
-        Steel fabrication drawings · Tekla
+	Rebound Hammmering, UPV, Core Test, Perfometer
       </>
     ),
   },
+
   {
-    number: "03",
+    number: "04",
     category: "ESTIMATE",
     title: "Estimation and costing",
     description:
@@ -181,20 +199,6 @@ const services = [
         Bill of quantities
         <br />
         Rate analysis · BBS
-      </>
-    ),
-  },
-  {
-    number: "04",
-    category: "BUILD",
-    title: "Civil construction",
-    description:
-      "Commercial, industrial and domestic buildings, including PEB sheds, treatment plant tanks and waterpark structures.",
-    scope: (
-      <>
-        Commercial, industrial and pharma
-        <br />
-        MEP via associate consultants
       </>
     ),
   },
@@ -333,7 +337,6 @@ gsap.utils.toArray(".service-item").forEach((item) => {
               </p>
 
             <span className="service-arrow">
-  <Arrow size={17} />
 </span>
             </article>
           ))}

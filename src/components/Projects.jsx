@@ -294,7 +294,8 @@
 
 
 
-import React, { useState, useRef } from "react";
+
+import React, { useState, useRef, useMemo, useEffect } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -303,6 +304,38 @@ import Arrow from "./Arrow";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
+// ==========================================
+// COMPANY CONTACT DETAILS
+// Add actual contact numbers here.
+// ==========================================
+
+const companyContacts = {
+  "Somerset Therapeutics": "",
+  "Wintac Limited": "",
+  "Mystical Biotech": "",
+  "Acebright Pharma": "",
+  "Wexford Laboratories": "",
+  "Eshwari Textile Processing": "",
+  "LM Power Blade India": "",
+  "TVS Sundaram Motors": "",
+  "NTTF": "",
+  "Tata Advanced Systems": "",
+  "Aakara Builders & Developers": "",
+  "Global Textiles": "",
+  "Manika Plastech": "",
+  "Ganga Cooker Factory": "",
+  "Rishiyanth Incorp": "",
+  "April 3rd Foods": "",
+  "Ra Organics": "",
+  "Malabar Housing & Charitable Trust": "",
+  "Sabhika Pharmaceuticals": "",
+  "Funworld & Resorts India": "",
+};
+
+// ==========================================
+// PROJECT DATA
+// ==========================================
+
 const projects = [
   // PHARMA
   {
@@ -310,30 +343,35 @@ const projects = [
     client: "Somerset Therapeutics",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
+    status: "Completed",
   },
   {
     name: "Pharma expansion, 80,000 sq ft",
     client: "Somerset Therapeutics",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
+    status: "Completed",
   },
   {
     name: "Pharma PEB building, 62,500 sq ft",
     client: "Somerset Therapeutics",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
+    status: "Completed",
   },
   {
     name: "Microbiology lab, 11,200 sq ft, with boiler and utility foundations",
     client: "Wintac Limited",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
+    status: "Completed",
   },
   {
     name: "Pharma building",
     client: "Mystical Biotech",
     location: "Hoskote, KIADB",
     sector: "Pharma",
+    status: "Completed",
   },
 
   // WATER
@@ -342,42 +380,49 @@ const projects = [
     client: "Acebright Pharma",
     location: "Jigani, Bengaluru",
     sector: "Water",
+    status: "Completed",
   },
   {
     name: "Combined effluent treatment plant, 40 kLD",
     client: "Wexford Laboratories",
     location: "Tumakuru",
     sector: "Water",
+    status: "Completed",
   },
   {
     name: "Effluent treatment plant, 300 kLD",
     client: "Eshwari Textile Processing",
     location: "Peenya, Bengaluru",
     sector: "Water",
+    status: "Completed",
   },
   {
     name: "Sewage treatment plant, 250 kLD",
     client: "LM Power Blade India",
     location: "Dabaspete, Bengaluru",
     sector: "Water",
+    status: "Completed",
   },
   {
     name: "Effluent treatment plant, 100 kLD",
     client: "TVS Sundaram Motors",
     location: "Kadakola, Mysuru",
     sector: "Water",
+    status: "Completed",
   },
   {
     name: "Sewage treatment plant, 100 kLD",
     client: "NTTF",
     location: "Dharwad",
     sector: "Water",
+    status: "Completed",
   },
   {
     name: "Effluent plant upgrade",
     client: "Tata Advanced Systems",
     location: "Electronic City, Bengaluru",
     sector: "Water",
+    status: "Completed",
   },
 
   // COMMERCIAL
@@ -386,18 +431,21 @@ const projects = [
     client: "Aakara Builders & Developers",
     location: "Kengeri, Bengaluru",
     sector: "Commercial",
+    status: "Completed",
   },
   {
     name: "Commercial building, GF + 3 floors",
     client: "Global Textiles",
     location: "Yeshwanthpur, Bengaluru",
     sector: "Commercial",
+    status: "Completed",
   },
   {
     name: "Office building",
     client: "Manika Plastech",
     location: "Alur, Tamil Nadu",
     sector: "Commercial",
+    status: "Completed",
   },
 
   // INDUSTRIAL
@@ -406,24 +454,28 @@ const projects = [
     client: "Ganga Cooker Factory",
     location: "Gerupalaya, Bengaluru",
     sector: "Industrial",
+    status: "Completed",
   },
   {
     name: "Industrial building",
     client: "Rishiyanth Incorp",
     location: "Vemgal, Kolar",
     sector: "Industrial",
+    status: "Completed",
   },
   {
     name: "Cold room and effluent plant",
     client: "April 3rd Foods",
     location: "Electronic City, Bengaluru",
     sector: "Industrial",
+    status: "Completed",
   },
   {
     name: "Mushroom manufacturing unit",
     client: "Ra Organics",
     location: "Harohalli, Bengaluru",
     sector: "Industrial",
+    status: "Completed",
   },
 
   // HOUSING
@@ -432,12 +484,14 @@ const projects = [
     client: "Malabar Housing & Charitable Trust",
     location: "Padarayanapura, Bengaluru",
     sector: "Housing",
+    status: "Completed",
   },
   {
     name: "Low cost houses, 49 units",
     client: "Malabar Housing & Charitable Trust",
     location: "Padarayanapura, Bengaluru",
     sector: "Housing",
+    status: "Completed",
   },
 
   // HEALTHCARE
@@ -446,6 +500,7 @@ const projects = [
     client: "Sabhika Pharmaceuticals",
     location: "10 districts, Karnataka",
     sector: "Healthcare",
+    status: "Completed",
   },
 
   // LEISURE
@@ -454,50 +509,81 @@ const projects = [
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
+    status: "Ongoing",
   },
   {
     name: "Aquarium, ETP and aquarium tanks, 32,000 sq ft",
     client: "Funworld & Resorts India",
     location: "TV Towers, Bengaluru",
     sector: "Leisure",
+    status: "Completed",
   },
   {
     name: "Water slides support building (PEB), 24,000 sq ft",
     client: "Funworld & Resorts India",
     location: "TV Towers, Bengaluru",
     sector: "Leisure",
+    status: "Completed",
   },
   {
     name: "Wave pool and filtration tanks, 18,000 sq ft",
     client: "Funworld & Resorts India",
     location: "TV Towers, Bengaluru",
     sector: "Leisure",
+    status: "Completed",
   },
 ];
 
-const sectors = [
-  "All",
-  "Pharma",
-  "Water",
-  "Commercial",
-  "Industrial",
-  "Housing",
-  "Healthcare",
-  "Leisure",
-];
+// ==========================================
+// PROJECT COMPONENT
+// ==========================================
 
 const Projects = () => {
-  const [activeSector, setActiveSector] = useState("All");
+  const [activeStatus, setActiveStatus] = useState("Completed");
+  const [showAllCompanies, setShowAllCompanies] = useState(false);
+
   const sectionRef = useRef(null);
 
-  const filteredProjects =
-    activeSector === "All"
-      ? projects
-      : projects.filter(
-          (project) => project.sector === activeSector
-        );
+  // Filter projects
+  const filteredProjects = useMemo(() => {
+    return projects.filter(
+      (project) => project.status === activeStatus
+    );
+  }, [activeStatus]);
 
-  // Animate heading, filters and footer
+  // Group projects by company
+  const groupedCompanies = useMemo(() => {
+    const groups = {};
+
+    filteredProjects.forEach((project) => {
+      if (!groups[project.client]) {
+        groups[project.client] = [];
+      }
+
+      groups[project.client].push(project);
+    });
+
+    return Object.entries(groups).map(([name, companyProjects]) => ({
+      name,
+      projects: companyProjects,
+      contact: companyContacts[name] || "",
+    }));
+  }, [filteredProjects]);
+
+  // Display first five or all companies
+  const visibleCompanies = showAllCompanies
+    ? groupedCompanies
+    : groupedCompanies.slice(0, 5);
+
+  // Reset view more when switching status
+  useEffect(() => {
+    setShowAllCompanies(false);
+  }, [activeStatus]);
+
+  // ==========================================
+  // HEADER ANIMATIONS
+  // ==========================================
+
   useGSAP(
     () => {
       const mm = gsap.matchMedia();
@@ -505,54 +591,28 @@ const Projects = () => {
       mm.add(
         "(prefers-reduced-motion: no-preference)",
         () => {
-          // Heading animation
           gsap.from(".projects-header > *", {
-            y: 45,
+            y: 40,
             opacity: 0,
             duration: 0.9,
             stagger: 0.15,
             ease: "power3.out",
             scrollTrigger: {
               trigger: ".projects-header",
-              start: "top 82%",
+              start: "top 85%",
               toggleActions: "play none none reverse",
             },
           });
 
-          // Filter buttons animation
-          gsap.from(".project-filter", {
+          gsap.from(".projects-filters > *", {
             y: 20,
             opacity: 0,
             duration: 0.5,
-            stagger: 0.06,
+            stagger: 0.1,
             ease: "power2.out",
             scrollTrigger: {
               trigger: ".projects-filters",
-              start: "top 88%",
-              toggleActions: "play none none reverse",
-            },
-          });
-
-          // Project count animation
-          gsap.from(".projects-count", {
-            opacity: 0,
-            y: 15,
-            duration: 0.6,
-            scrollTrigger: {
-              trigger: ".projects-count",
               start: "top 90%",
-              toggleActions: "play none none reverse",
-            },
-          });
-
-          // Footer animation
-          gsap.from(".projects-footer", {
-            opacity: 0,
-            y: 25,
-            duration: 0.8,
-            scrollTrigger: {
-              trigger: ".projects-footer",
-              start: "top 95%",
               toggleActions: "play none none reverse",
             },
           });
@@ -564,21 +624,38 @@ const Projects = () => {
     { scope: sectionRef }
   );
 
-  // Animate project rows individually.
-  // Re-run when the selected sector changes.
+  // ==========================================
+  // COMPANY ANIMATIONS
+  // ==========================================
+
   useGSAP(
     () => {
-      const rows = gsap.utils.toArray(".project-row");
+      const companies = gsap.utils.toArray(".company-group");
 
-      rows.forEach((row) => {
-        gsap.from(row, {
-          x: -80,
+      companies.forEach((company) => {
+        gsap.from(company, {
+          y: 30,
           opacity: 0,
-          duration: 0.75,
+          duration: 0.65,
           ease: "power3.out",
           scrollTrigger: {
-            trigger: row,
+            trigger: company,
             start: "top 90%",
+            toggleActions: "play none none reverse",
+          },
+        });
+
+        const rows = company.querySelectorAll(".company-project-row");
+
+        gsap.from(rows, {
+          x: -25,
+          opacity: 0,
+          duration: 0.5,
+          stagger: 0.08,
+          ease: "power2.out",
+          scrollTrigger: {
+            trigger: company,
+            start: "top 85%",
             toggleActions: "play none none reverse",
           },
         });
@@ -586,10 +663,14 @@ const Projects = () => {
     },
     {
       scope: sectionRef,
-      dependencies: [filteredProjects],
+      dependencies: [activeStatus, showAllCompanies],
       revertOnUpdate: true,
     }
   );
+
+  // ==========================================
+  // RENDER
+  // ==========================================
 
   return (
     <section
@@ -599,7 +680,8 @@ const Projects = () => {
     >
       <div className="projects-container">
 
-        {/* Section heading */}
+        {/* HEADER */}
+
         <div className="projects-header">
           <div>
             <span className="projects-eyebrow">
@@ -616,69 +698,175 @@ const Projects = () => {
           </p>
         </div>
 
-        {/* Sector filters */}
+        {/* STATUS FILTERS */}
+
         <div
           className="projects-filters"
           role="group"
-          aria-label="Filter projects by sector"
+          aria-label="Filter projects by status"
         >
-          {sectors.map((sector) => (
+          {["Completed", "Ongoing"].map((status) => (
             <button
-              key={sector}
+              key={status}
               type="button"
               className={`project-filter ${
-                activeSector === sector ? "active" : ""
+                activeStatus === status ? "active" : ""
               }`}
-              onClick={() => setActiveSector(sector)}
-              aria-pressed={activeSector === sector}
+              onClick={() => setActiveStatus(status)}
+              aria-pressed={activeStatus === status}
             >
-              {sector}
+              {status.toUpperCase()}
             </button>
           ))}
         </div>
 
-        {/* Project count */}
+        {/* PROJECT COUNT */}
+
         <div className="projects-count">
           <span>
-            SHOWING {filteredProjects.length} OF {projects.length} PROJECTS
+            SHOWING {filteredProjects.length} PROJECTS
           </span>
 
-          <span>{activeSector.toUpperCase()}</span>
+          <span>{activeStatus.toUpperCase()}</span>
         </div>
 
-        {/* Project ledger */}
-        <div className="projects-list">
-          {filteredProjects.map((project) => (
-            <article
-              className="project-row"
-              key={`${project.client}-${project.name}`}
+        {/* COMPANY LIST */}
+
+        <div className="companies-list">
+
+          {visibleCompanies.length > 0 ? (
+            visibleCompanies.map((company, index) => (
+
+              <article
+                className="company-group"
+                key={company.name}
+              >
+
+                {/* COMPANY HEADER */}
+
+                <div className="company-header">
+
+                  <div className="company-identity">
+
+                    <span className="company-index">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <div className="company-name-wrap">
+                      <h3>{company.name}</h3>
+
+                      <span className="company-project-count">
+                        {company.projects.length}{" "}
+                        {company.projects.length === 1
+                          ? "PROJECT"
+                          : "PROJECTS"}
+                      </span>
+                    </div>
+
+                  </div>
+
+                  {/* CONTACT */}
+
+                  <div className="company-contact">
+                    <span>CONTACT</span>
+
+                    {company.contact ? (
+                      <a href={`tel:${company.contact}`}>
+                        {company.contact}
+                      </a>
+                    ) : (
+                      <span className="contact-pending">
+                        Contact details to be added
+                      </span>
+                    )}
+                  </div>
+
+                </div>
+
+                {/* PROJECTS ALWAYS OPEN */}
+
+                <div className="company-projects">
+                  <div className="company-projects-inner">
+
+                    {company.projects.map((project, projectIndex) => (
+
+                      <article
+                        className="company-project-row"
+                        key={`${project.name}-${projectIndex}`}
+                      >
+
+                        <span className="nested-arrow">↳</span>
+
+                        <span className="nested-index">
+                          {String(projectIndex + 1).padStart(2, "0")}
+                        </span>
+
+                        <div className="nested-project-main">
+                          <h4>{project.name}</h4>
+                        </div>
+
+                        <div className="nested-project-location">
+                          <span>LOCATION</span>
+                          <p>{project.location}</p>
+                        </div>
+
+                        <div className="nested-project-sector">
+                          <span>SECTOR</span>
+                          <p>{project.sector}</p>
+                        </div>
+
+                        
+
+                      </article>
+
+                    ))}
+
+                  </div>
+                </div>
+
+              </article>
+
+            ))
+          ) : (
+            <div className="projects-empty">
+              <p>No projects available in this category.</p>
+            </div>
+          )}
+
+        </div>
+
+        {/* VIEW MORE / SHOW LESS */}
+
+        {groupedCompanies.length > 5 && (
+          <div className="projects-view-more">
+
+            <button
+              type="button"
+              onClick={() => setShowAllCompanies((prev) => !prev)}
+              aria-expanded={showAllCompanies}
             >
-              <span className="project-index">
-                {String(
-                  projects.indexOf(project) + 1
-                ).padStart(2, "0")}
+              {showAllCompanies ? "SHOW LESS" : "VIEW MORE"}
+
+              <span
+                className={`view-more-arrow ${
+                  showAllCompanies ? "rotated" : ""
+                }`}
+              >
+                ↓
               </span>
+            </button>
 
-              <div className="project-main">
-                <h3>{project.name}</h3>
-                <p>{project.client}</p>
-              </div>
+            <span className="view-more-count">
+              {showAllCompanies
+                ? "SHOWING ALL COMPANIES"
+                : `${groupedCompanies.length - 5} MORE COMPANIES`}
+            </span>
 
-              <span className="project-location">
-                {project.location}
-              </span>
+          </div>
+        )}
 
-              <span className="project-sector">
-                {project.sector}
-              </span>
-	    <span className="service-arrow">
-  <Arrow size={17} />
-</span>
-            </article>
-          ))}
-        </div>
+        {/* FOOTER */}
 
-        {/* Footer */}
         <div className="projects-footer">
           <span>ASWE CONSTRUCTIONS & ENGINEERING LLP</span>
           <span>ENGINEERING · EXECUTION · DELIVERY</span>

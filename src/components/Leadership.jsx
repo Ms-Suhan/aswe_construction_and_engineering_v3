@@ -11,14 +11,6 @@ const leaders = [
     qualification:
       "Diploma in Civil, BE Civil, M.Tech Structures, PhD.",
   },
-  {
-    initials: "AI",
-    role: "DESIGN HEAD",
-    experience: "28 YEARS",
-    name: "Mr. Aarif Iqbal",
-    qualification:
-      "BE Civil, M.Tech Structures; structural consultation.",
-  },
 ];
 
 const Leadership = () => {

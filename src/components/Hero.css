@@ -1,8 +1,15 @@
 
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
-/* Global reset */
+/* ==========================================
+   GOOGLE FONTS
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* ==========================================
+   GLOBAL RESET
+========================================== */
+
 * {
   margin: 0;
   padding: 0;
@@ -31,7 +38,10 @@ body {
   padding: 0;
 }
 
-/* Hero container */
+/* ==========================================
+   HERO CONTAINER
+========================================== */
+
 .hero {
   position: relative;
   isolation: isolate;
@@ -44,23 +54,44 @@ body {
   display: flex;
   flex-direction: column;
 
-  background: #111;
+  background: #080808;
   color: #fff;
 }
 
-/* Background video */
+/* ==========================================
+   BACKGROUND VIDEO
+========================================== */
+
 .hero-video {
   position: absolute;
   inset: 0;
   z-index: -2;
 
+  display: block;
   width: 100%;
   height: 100%;
+
   object-fit: cover;
   object-position: center;
+
+  background: #000;
+  pointer-events: none;
+  border: none;
+
+  transform-origin: center center;
+  will-change: transform;
 }
 
-/* Cinematic overlay */
+@media (max-width: 768px) {
+  .hero-video {
+    object-position: center center;
+  }
+}
+
+/* ==========================================
+   CINEMATIC OVERLAY
+========================================== */
+
 .hero-overlay {
   position: absolute;
   inset: 0;
@@ -70,11 +101,14 @@ body {
     180deg,
     rgba(0, 0, 0, 0.58) 0%,
     rgba(0, 0, 0, 0.30) 45%,
-    rgba(0, 0, 0, 0.72) 100%
+    rgba(0, 0, 0, 0.78) 100%
   );
 }
 
-/* Header */
+/* ==========================================
+   HEADER
+========================================== */
+
 .hero-header {
   position: relative;
   z-index: 5;
@@ -91,7 +125,10 @@ body {
   border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
-/* Brand */
+/* ==========================================
+   BRAND
+========================================== */
+
 .brand {
   display: flex;
   align-items: center;
@@ -123,7 +160,10 @@ body {
   letter-spacing: 0.5px;
 }
 
-/* Navigation */
+/* ==========================================
+   DESKTOP NAVIGATION
+========================================== */
+
 .hero-nav {
   display: flex;
   align-items: center;
@@ -152,7 +192,7 @@ body {
 
   width: 0;
   height: 1px;
-  background: white;
+  background: #c9a45c;
 
   transition: width 0.25s ease;
 }
@@ -162,14 +202,15 @@ body {
 }
 
 .hero-nav a:hover {
-  color: white;
+  color: #fff;
 }
 
 /* CTA */
+
 .hero-nav .nav-cta {
   padding: 12px 19px;
 
-  background: #fff;
+  background: #c9a45c;
   color: #111;
 
   font-size: 10px;
@@ -180,161 +221,128 @@ body {
 }
 
 .hero-nav .nav-cta:hover {
-  background: #d8d8d8;
+  background: #e3c17f;
   color: #111;
 }
 
-/* Main content */
+/* ==========================================
+   HERO CONTENT
+========================================== */
+
 .hero-content {
   position: relative;
   z-index: 2;
 
   flex: 1;
   width: 100%;
+  min-height: 0;
 
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
 
-  padding: 40px 24px 100px;
+  padding: 30px 24px 65px;
   text-align: center;
 }
 
-/* Main heading */
-.hero-content h1 {
+/* ==========================================
+   3D LOGO
+========================================== */
+
+.hero-logo {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: min(320px, 75vw);
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+
+  margin: 0 auto;
+}
+
+.hero-logo > * {
+  max-width: 100%;
+}
+
+/* ==========================================
+   ASWE BRAND NAME
+========================================== */
+
+.aswe-logo-name {
+  margin-top: -25px;
 
   font-family: 'Manrope', sans-serif;
-  font-size: clamp(38px, 5.2vw, 72px);
+  font-size: clamp(75px, 9vw, 110px);
   font-weight: 800;
-  line-height: 1.08;
-  letter-spacing: -3px;
+  line-height: 0.95;
+
+  letter-spacing: 0.12em;
+  padding-left: 0.12em;
+
+  background: linear-gradient(
+    135deg,
+    #f5e2b5 0%,
+    #c9a45c 35%,
+    #a77d38 65%,
+    #e6c989 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  filter: drop-shadow(
+    0 5px 18px rgba(201, 164, 92, 0.18)
+  );
+}
+
+/* ==========================================
+   MAIN HEADING
+========================================== */
+
+.hero-content h1 {
+  max-width: 950px;
+  margin-top: 25px;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(18px, 2.6vw, 32px);
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.6px;
 
   color: #f3f3f3;
 }
 
-/* Subtitle */
+.hero-content .golden {
+  color: #c9a45c;
+}
+
+/* ==========================================
+   SUBTITLE
+========================================== */
+
 .hero-content p {
   max-width: 760px;
-  margin-top: 30px;
+  margin-top: 17px;
 
   font-family: 'Inter', sans-serif;
-  font-size: clamp(13px, 1.05vw, 15px);
+  font-size: clamp(12px, 1.1vw, 15px);
   font-weight: 400;
   line-height: 1.8;
-  letter-spacing: 0.1px;
+  letter-spacing: 1px;
 
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.85);
 }
 
-/* Tablet */
-@media (max-width: 900px) {
-  .hero-header {
-    min-height: 70px;
-  }
+/* ==========================================
+   HAMBURGER BUTTON
+========================================== */
 
-  .hero-nav {
-    gap: 14px;
-  }
-
-  .hero-nav a {
-    font-size: 10px;
-  }
-
-  .hero-content h1 {
-    letter-spacing: -2px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 650px) {
-  .hero {
-    min-height: 500px;
-  }
-
-  .hero-header {
-    min-height: 68px;
-    padding: 0 18px;
-  }
-
-  .brand-name {
-    font-size: 25px;
-  }
-
-  .brand-description {
-    font-size: 8px;
-  }
-
-  .hero-nav {
-    gap: 0;
-  }
-
-  .hero-nav a:not(.nav-cta) {
-    display: none;
-  }
-
-  .hero-nav .nav-cta {
-    padding: 11px 13px;
-    font-size: 9px;
-  }
-
-  .hero-content {
-    padding: 30px 22px 70px;
-  }
-
-  .hero-content h1 {
-    font-size: clamp(34px, 8vw, 48px);
-    letter-spacing: -1.8px;
-    line-height: 1.12;
-  }
-
-  .hero-content p {
-    max-width: 440px;
-    margin-top: 24px;
-    font-size: 13px;
-    line-height: 1.7;
-  }
-
-  .desktop-break {
-    display: none;
-  }
-}
-
-/* Small mobile */
-@media (max-width: 380px) {
-  .brand {
-    gap: 8px;
-  }
-
-  .brand-name {
-    font-size: 22px;
-  }
-
-  .brand-description {
-    font-size: 7px;
-  }
-
-  .hero-content h1 {
-    font-size: 32px;
-  }
-}
-
-/* Reduced motion accessibility */
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-  }
-}
-
-
-/* Hamburger button */
 .hamburger {
   display: none;
+
   width: 42px;
   height: 42px;
   padding: 10px;
@@ -361,6 +369,7 @@ body {
 }
 
 /* Hamburger animation */
+
 .hamburger.active span:first-child {
   transform: translateY(7.5px) rotate(45deg);
 }
@@ -373,12 +382,36 @@ body {
   transform: translateY(-7.5px) rotate(-45deg);
 }
 
-/* Mobile menu */
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
 .mobile-nav {
   display: none;
 }
 
-/* Tablet and mobile */
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+  .hero-header {
+    min-height: 70px;
+  }
+
+  .hero-nav {
+    gap: 14px;
+  }
+
+  .hero-nav a {
+    font-size: 10px;
+  }
+}
+
+/* ==========================================
+   MOBILE NAVIGATION BREAKPOINT
+========================================== */
+
 @media (max-width: 768px) {
   .hero-nav {
     display: none;
@@ -402,7 +435,7 @@ body {
     flex-direction: column;
 
     background: rgba(12, 12, 12, 0.97);
-    border-bottom: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 
     opacity: 0;
     visibility: hidden;
@@ -434,18 +467,18 @@ body {
     font-weight: 500;
     letter-spacing: 1.2px;
 
-    border-bottom: 1px solid rgba(255,255,255,0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   }
 
   .mobile-nav > a:hover {
-    color: #aaa;
+    color: #c9a45c;
   }
 
   .mobile-nav > .mobile-nav-cta {
     margin-top: 20px;
     padding: 15px;
 
-    background: white;
+    background: #c9a45c;
     color: #111;
 
     text-align: center;
@@ -454,73 +487,129 @@ body {
   }
 }
 
-/* Respect reduced motion */
+/* ==========================================
+   TABLET LOGO
+========================================== */
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 25px 20px 50px;
+  }
+
+  .hero-logo {
+    width: min(290px, 72vw);
+  }
+
+  .aswe-logo-name {
+    margin-top: -18px;
+    font-size: clamp(65px, 13vw, 90px);
+  }
+
+  .hero-content h1 {
+    margin-top: 22px;
+    font-size: clamp(17px, 3.5vw, 24px);
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero-header {
+    min-height: 68px;
+    padding: 0 18px;
+  }
+
+  .brand {
+    gap: 9px;
+  }
+
+  .brand-name {
+    font-size: 25px;
+  }
+
+  .brand-divider {
+    height: 30px;
+  }
+
+  .brand-description {
+    font-size: 8px;
+  }
+
+  .hero-content {
+    padding: 20px 18px 45px;
+  }
+
+  .hero-logo {
+    width: min(250px, 75vw);
+  }
+
+  .aswe-logo-name {
+    margin-top: -13px;
+    font-size: clamp(57px, 15vw, 75px);
+    letter-spacing: 0.1em;
+    padding-left: 0.1em;
+  }
+
+  .hero-content h1 {
+    margin-top: 20px;
+    font-size: clamp(15px, 4.2vw, 20px);
+    line-height: 1.5;
+    letter-spacing: -0.3px;
+  }
+
+  .hero-content p {
+    margin-top: 15px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-name {
+    font-size: 22px;
+  }
+
+  .brand-description {
+    font-size: 7px;
+  }
+
+  .hero-logo {
+    width: min(220px, 72vw);
+  }
+
+  .aswe-logo-name {
+    font-size: 55px;
+  }
+
+  .hero-content h1 {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
 @media (prefers-reduced-motion: reduce) {
-  .hamburger span,
-  .mobile-nav {
-    transition: none;
-  }
-}
-
-
-.hero-video {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-
-  display: block;
-  width: 100%;
-  height: 100%;
-
-  object-fit: cover;
-  object-position: center;
-
-  pointer-events: none;
-  background: #000;
-}
-
-@media (max-width: 768px) {
-  .hero-video {
-    object-position: center center;
-  }
-}
-.hero-video {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  object-position: center;
-  background: #000;
-  pointer-events: none;
-  border: none;
-}
-
-
-.hero-video {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-
-  display: block;
-  width: 100%;
-  height: 100%;
-
-  object-fit: cover;
-  object-position: center;
-
-  background: #000;
-  pointer-events: none;
-  border: none;
-
-  transform-origin: center center;
-  will-change: transform;
-}
-
-@media (max-width: 768px) {
-  .hero-video {
-    object-position: center center;
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
   }
 }
