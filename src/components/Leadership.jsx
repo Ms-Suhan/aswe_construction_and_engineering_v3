@@ -92,7 +92,7 @@ const teamMembers = [
 	name: "Mohammed Irshad Ibraheem",
 	role: "Project Manager",
 	experience: "Add",
-	image: "../../emp_images/irshad_sir.png"
+	image: "/images/emp_images/irshad_sir.png"
     },
   {
     initials: "SH",
