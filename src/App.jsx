@@ -9,6 +9,8 @@ import TechnicalPractice from './components/TechnicalPractice'
 import Leadership from './components/Leadership'
 import ContactCTA from './components/ContactCTA'
 import Footer from './components/Footer'
+import GlobeSection from './components/globe/GlobeSection'
+import Clients from './components/Clients'
 
 
 function App() {
@@ -19,10 +21,12 @@ function App() {
    <Hero/>
    <CompanyFacts/>
    <Services/>
+    <GlobeSection/>
    <Projects/>
    <CompanyHistory/>
-   <TechnicalPractice/>
    <Leadership/>
+
+      <Clients/>
    <ContactCTA/>
    <Footer/>
    </>

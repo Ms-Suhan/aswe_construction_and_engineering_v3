@@ -1,0 +1,61 @@
+.clients {
+  --gold: #d4af37;
+  background: #0a0a0a;
+  padding: 96px 24px;
+  text-align: center;
+}
+.clients__eyebrow {
+  color: var(--gold);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin: 0 0 8px;
+}
+.clients__title {
+  color: #fff;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin: 0 0 48px;
+}
+.clients__grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.clients__card {
+  position: relative;
+  aspect-ratio: 2 / 1;          /* same shape as every logo file (600x300) */
+  background: #141414;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.3s, transform 0.3s, background 0.3s;
+}
+.clients__logo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.8;
+  transition: opacity 0.35s;
+}
+.clients__logo--hover {
+  opacity: 0;
+}
+.clients__card:hover {
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+/* hover: swap to the real brand colours on a light card */
+.clients__card:has(.clients__logo--hover):hover {
+  background: #f5f2ea;
+}
+.clients__card:hover .clients__logo { opacity: 0; }
+.clients__card:hover .clients__logo--hover { opacity: 1; }
+.clients__card:not(:has(.clients__logo--hover)):hover .clients__logo { opacity: 1; }
+
+@media (max-width: 520px) {
+  .clients__grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}

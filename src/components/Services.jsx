@@ -148,42 +148,42 @@ const services = [
     category: "BUILD",
     title: "Civil Construction",
     description:
-      "Commercial, Water Parks, Amuzement Parks, PEB Sheds, Effluent & Sewage Treatment Plants.",
+      "Commercial Buildings, Industrial Buildings, Water Parks, Amuzement Parks, PEB Sheds, Effluent & Sewage Treatment Plants.",
 
     scope: (
       <>
-        Commercial, Industrial and Pharma
+        Commercial Buildings, Industrial Buildings
         <br />
-        MEP via associate consultants
-      </>
+	Amuzement Parks	
+	</>
     ),
   },
 
   {
-    number: "03",
+    number: "02",
     category: "DESIGN",
     title: "Structural Design Engineering",
     description:
-      "Structural steel and RCC design to Indian, British and American standards for  commercial, industrial, educational and residential structures.",
+      "Structural Steel, Proof Checking and RCC Design to Indian, British And American Standards For  Commercial Buildings, Industrial Buildings, Educational and Residential Structures.",
     scope: (
       <>
-        RCC
-        <br />
+        RCC, Design & Drawing, PSC etc.
+	<br />
         Structural Steel to IS, BIS and AISC
       </>
     ),
   },
     {
-    number: "02",
-    category: "DETAIL",
+    number: "03",
+    category: "TESTING",
     title: "Structural Stability, Assesment & Feasability Study of Buildings",
     description:
-      "RCC detailing and drawing development in AutoCAD to Indian and international standards.",
+      "Asbuilt Drawings, NDT Testing, Rehablitation and Retro Fittings Solutions, Theoritical Analysis",
     scope: (
       <>
         Structural Detailing
         <br />
-	Rebound Hammmering, UPV, Core Test, Perfometer
+	Rebound Hammmering, UPV, Core Test, Perfometer, Dye Penetration Test, Half Potential Test, Carbonation Test, Soil Testing, Total Station Servey.
       </>
     ),
   },
@@ -193,7 +193,7 @@ const services = [
     category: "ESTIMATE",
     title: "Estimation and costing",
     description:
-      "BOQs, rate analysis, bar bending schedules and tender documents.",
+      "BOQs,Thrid Party Bill Verification (DPR), Valuation, Rate Analysis, Bar Bending Schedules and Tender Documents.",
     scope: (
       <>
         Bill of quantities

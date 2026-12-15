@@ -306,6 +306,9 @@ const Hero = () => {
           ASWE
         </h2>
 
+        <p>
+          <span className="golden lb">A </span> <span className="golden lb">S</span>ervice to <span className="golden lb">W</span>orld <span className="golden lb">E</span>nrichment
+        </p>
         {/* Main Heading */}
         <h1>
           "Serving To{" "}
@@ -315,9 +318,6 @@ const Hero = () => {
         </h1>
 
         {/* Subtitle */}
-        <p>
-          We Build Structures, India Stands On.
-        </p>
 
       </div>
     </section>

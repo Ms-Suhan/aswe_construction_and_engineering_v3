@@ -1,185 +1,566 @@
 
+
 .leadership {
+  position: relative;
   width: 100%;
-  padding: 120px clamp(20px, 7vw, 110px);
-  background: #080808;
-  color: #fff;
+  padding: 110px 24px 70px;
+  background: #101820;
+  color: #f4f1e9;
+  overflow: hidden;
 }
 
 .leadership-container {
   width: 100%;
-  max-width: 1400px;
+  max-width: 1200px;
   margin: 0 auto;
 }
 
-/* Heading */
-
-.leadership-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 40px;
-  margin-bottom: 65px;
-}
+/* Shared typography */
 
 .leadership-eyebrow {
-  display: block;
-  margin-bottom: 22px;
-
+  display: inline-block;
+  color: #c9a45c;
   font-family: "Inter", sans-serif;
   font-size: 10px;
   font-weight: 600;
-  letter-spacing: 2.3px;
-  color: rgba(255,255,255,.45);
+  letter-spacing: 2.5px;
+  line-height: 1.6;
+}
+
+.leadership-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 55px;
 }
 
 .leadership-heading h2 {
+  margin: 20px 0 0;
+  color: #f4f1e9;
   font-family: "Manrope", sans-serif;
-  font-size: clamp(42px, 5.5vw, 70px);
-  font-weight: 800;
-  line-height: 1.06;
+  font-size: clamp(42px, 5.5vw, 68px);
+  font-weight: 600;
   letter-spacing: -3px;
-  color: #f4f4f4;
+  line-height: 1.08;
 }
 
-.leadership-heading > p {
-  max-width: 340px;
-  padding-bottom: 8px;
-
+.leadership-heading > p,
+.subsection-heading > p {
+  max-width: 360px;
+  margin: 0 0 5px;
+  color: #aab5c1;
   font-family: "Inter", sans-serif;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.9;
-  color: rgba(255,255,255,.55);
 }
 
-/* Profile grid */
+/* CEO feature card */
 
-.leadership-grid {
+.ceo-feature {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: 0.85fr 1.15fr;
+  min-height: 510px;
+  background: #17283a;
+  border: 1px solid rgba(201, 164, 92, 0.28);
 }
 
-.leader-card {
-  min-height: 390px;
-  padding: 28px;
-
+.ceo-visual {
+  position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-
-  border: 1px solid rgba(255,255,255,.17);
-  background: #0c0c0c;
-
-  transition: background .3s ease;
-}
-
-.leader-card:hover {
-  background: #111;
-}
-
-.leader-card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.leader-number,
-.leader-experience {
-  font-family: "Inter", sans-serif;
-  font-size: 10px;
-  letter-spacing: 1.5px;
-  color: rgba(255,255,255,.45);
-}
-
-/* Initials */
-
-.leader-initials {
-  width: 105px;
-  height: 105px;
-
-  display: flex;
   align-items: center;
   justify-content: center;
-
-  border: 1px solid rgba(255,255,255,.3);
-  border-radius: 50%;
-
-  font-family: "Manrope", sans-serif;
-  font-size: 34px;
-  font-weight: 700;
-  letter-spacing: -2px;
-  color: #fff;
+  min-height: 510px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(40, 97, 143, 0.28), transparent 58%),
+    linear-gradient(145deg, #1c3043, #101820);
+  border-right: 1px solid rgba(201, 164, 92, 0.2);
 }
 
-/* Details */
+.ceo-visual::before,
+.ceo-visual::after {
+  position: absolute;
+  content: "";
+  width: 330px;
+  height: 330px;
+  border: 1px solid rgba(201, 164, 92, 0.15);
+  border-radius: 50%;
+}
 
-.leader-role {
+.ceo-visual::after {
+  width: 250px;
+  height: 250px;
+  border-color: rgba(201, 164, 92, 0.1);
+}
+
+.ceo-visual-top,
+.ceo-visual-bottom {
+  position: absolute;
+  z-index: 1;
+  left: 28px;
+  right: 28px;
+  display: flex;
+  justify-content: space-between;
+  color: #aab5c1;
   font-family: "Inter", sans-serif;
   font-size: 9px;
   font-weight: 600;
   letter-spacing: 1.8px;
-  color: rgba(255,255,255,.5);
 }
 
-.leader-details h3 {
-  margin-top: 14px;
-
-  font-family: "Manrope", sans-serif;
-  font-size: clamp(23px, 3vw, 34px);
-  font-weight: 700;
-  letter-spacing: -1.3px;
-  color: #f5f5f5;
+.ceo-visual-top {
+  top: 28px;
 }
 
-.leader-details p {
-  max-width: 430px;
-  margin-top: 12px;
-
-  font-family: "Inter", sans-serif;
-  font-size: 12px;
-  line-height: 1.8;
-  color: rgba(255,255,255,.55);
+.ceo-visual-bottom {
+  bottom: 28px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
-/* Project manager experience */
-
-.leadership-experience {
+.ceo-monogram {
+  position: relative;
+  z-index: 1;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-
-  margin-top: 75px;
-  padding: 35px 0;
-
-  border-top: 1px solid rgba(255,255,255,.2);
-  border-bottom: 1px solid rgba(255,255,255,.2);
+  width: 205px;
+  height: 205px;
+  place-items: center;
+  border: 1px solid rgba(201, 164, 92, 0.55);
+  border-radius: 50%;
+  color: #c9a45c;
+  font-family: "Manrope", sans-serif;
+  font-size: 76px;
+  font-weight: 500;
+  letter-spacing: -5px;
+  background: rgba(16, 24, 32, 0.55);
+  box-shadow: 0 0 80px rgba(201, 164, 92, 0.08);
 }
 
-.experience-label {
-  grid-column: 1 / -1;
+.ceo-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px clamp(30px, 5vw, 70px);
+}
 
+.ceo-role {
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ceo-content h3 {
+  margin: 20px 0 10px;
+  color: #f4f1e9;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(38px, 4.2vw, 54px);
+  font-weight: 600;
+  letter-spacing: -2.5px;
+  line-height: 1.12;
+}
+
+.ceo-designation {
+  margin: 0;
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ceo-intro {
+  max-width: 540px;
+  margin: 28px 0;
+  color: #aab5c1;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.ceo-credentials {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 22px 0;
+  border-top: 1px solid rgba(201, 164, 92, 0.22);
+  border-bottom: 1px solid rgba(201, 164, 92, 0.22);
+}
+
+.ceo-credentials div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.ceo-credentials span {
+  color: #8493a2;
   font-family: "Inter", sans-serif;
   font-size: 9px;
-  letter-spacing: 2px;
-  color: rgba(255,255,255,.45);
+  letter-spacing: 1.3px;
+}
+
+.ceo-credentials strong {
+  color: #f4f1e9;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.ceo-journey-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: fit-content;
+  min-width: 205px;
+  margin-top: 28px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid #c9a45c;
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.ceo-journey-link:hover {
+  color: #f4f1e9;
+}
+
+.ceo-journey-link span {
+  font-size: 18px;
+}
+
+/* Subsection headings */
+
+.leadership-education,
+.leadership-journey,
+.team-section {
+  margin-top: 115px;
+}
+
+.subsection-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 38px;
+}
+
+.subsection-heading h3 {
+  margin: 13px 0 0;
+  color: #f4f1e9;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(30px, 3.8vw, 43px);
+  font-weight: 600;
+  letter-spacing: -1.8px;
+  line-height: 1.2;
+}
+
+/* Education cards */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid rgba(201, 164, 92, 0.25);
+  border-bottom: 1px solid rgba(201, 164, 92, 0.25);
+}
+
+.education-card {
+  position: relative;
+  min-height: 210px;
+  padding: 25px 22px;
+  border-right: 1px solid rgba(201, 164, 92, 0.2);
+  background: rgba(23, 40, 58, 0.35);
+}
+
+.education-card:last-child {
+  border-right: 0;
+}
+
+.education-number {
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.education-status {
+  display: inline-block;
+  margin: 12px 0 0;
+  padding: 5px 8px;
+  border: 1px solid rgba(201, 164, 92, 0.4);
+  color: #c9a45c;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.education-card h4 {
+  margin: 24px 0 10px;
+  color: #f4f1e9;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.education-card p {
+  margin: 0;
+  color: #aab5c1;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.education-detail {
+  display: block;
+  margin-top: 15px;
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+/* Professional timeline */
+
+.journey-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.journey-timeline::before {
+  position: absolute;
+  top: 8px;
+  bottom: 20px;
+  left: 145px;
+  width: 1px;
+  content: "";
+  background: linear-gradient(
+    to bottom,
+    rgba(201, 164, 92, 0.65),
+    rgba(201, 164, 92, 0.12)
+  );
+}
+
+.journey-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 55px;
+  padding: 0 0 42px;
+}
+
+.journey-marker {
+  position: absolute;
+  top: 5px;
+  left: 139px;
+  z-index: 1;
+  display: grid;
+  width: 13px;
+  height: 13px;
+  place-items: center;
+  border: 1px solid #c9a45c;
+  border-radius: 50%;
+  background: #101820;
+}
+
+.journey-marker span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #c9a45c;
+}
+
+.journey-period {
+  padding-top: 3px;
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.journey-details {
+  padding: 0 0 30px;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.16);
+}
+
+.journey-index {
+  color: #778897;
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.7px;
+}
+
+.journey-details h4 {
+  margin: 10px 0 5px;
+  color: #f4f1e9;
+  font-family: "Manrope", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.journey-details h5 {
+  margin: 0;
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.journey-details p {
+  max-width: 720px;
+  margin: 13px 0 0;
+  color: #aab5c1;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.journey-aswe .journey-details {
+  padding: 25px;
+  border: 1px solid rgba(201, 164, 92, 0.4);
+  background: linear-gradient(
+    120deg,
+    rgba(201, 164, 92, 0.09),
+    rgba(23, 40, 58, 0.55)
+  );
+}
+
+.journey-aswe .journey-details h4 {
+  color: #c9a45c;
+}
+
+/* Experience statement */
+
+.leadership-experience {
+  position: relative;
+  margin-top: 75px;
+  padding: 65px clamp(25px, 6vw, 75px);
+  border: 1px solid rgba(201, 164, 92, 0.3);
+  background:
+    radial-gradient(ellipse at 90% 10%, rgba(40, 97, 143, 0.2), transparent 45%),
+    #17283a;
 }
 
 .leadership-experience h3 {
+  margin: 20px 0;
+  color: #f4f1e9;
   font-family: "Manrope", sans-serif;
-  font-size: clamp(23px, 3vw, 34px);
-  line-height: 1.2;
-  letter-spacing: -1.2px;
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 600;
+  letter-spacing: -2px;
+  line-height: 1.15;
 }
 
 .leadership-experience p {
-  align-self: center;
-  max-width: 400px;
-
+  max-width: 620px;
+  margin: 0;
+  color: #aab5c1;
   font-family: "Inter", sans-serif;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.9;
-  color: rgba(255,255,255,.55);
+}
+
+/* Team carousel */
+
+.team-carousel {
+  display: grid;
+  grid-auto-columns: minmax(235px, 1fr);
+  grid-auto-flow: column;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 5px 2px 22px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: #c9a45c #17283a;
+}
+
+.team-card {
+  display: flex;
+  min-height: 285px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 23px;
+  border: 1px solid rgba(201, 164, 92, 0.22);
+  background: #17283a;
+  scroll-snap-align: start;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(201, 164, 92, 0.65);
+}
+
+.team-card-top {
+  display: flex;
+  justify-content: space-between;
+  color: #8493a2;
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+}
+
+.team-avatar {
+  display: grid;
+  width: 85px;
+  height: 85px;
+  place-items: center;
+  border: 1px solid rgba(201, 164, 92, 0.5);
+  border-radius: 50%;
+  color: #c9a45c;
+  background: #101820;
+  font-family: "Manrope", sans-serif;
+  font-size: 27px;
+}
+
+.team-card-details > span {
+  color: #c9a45c;
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.team-card-details h4 {
+  margin: 10px 0 5px;
+  color: #f4f1e9;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.team-card-details p {
+  margin: 0;
+  color: #8493a2;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+}
+
+.team-scroll-hint {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 15px;
+  color: #8493a2;
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.team-scroll-hint span {
+  color: #c9a45c;
+  font-size: 15px;
 }
 
 /* Footer */
@@ -188,96 +569,451 @@
   display: flex;
   justify-content: space-between;
   gap: 20px;
+  margin-top: 80px;
   padding-top: 22px;
-
+  border-top: 1px solid rgba(201, 164, 92, 0.22);
+  color: #8493a2;
   font-family: "Inter", sans-serif;
-  font-size: 8px;
-  letter-spacing: 1.3px;
-  color: rgba(255,255,255,.35);
+  font-size: 9px;
+  letter-spacing: 1.5px;
 }
 
-/* Tablet */
+/* Responsive */
 
 @media (max-width: 900px) {
-  .leadership {
-    padding: 90px 35px;
+  .ceo-feature {
+    grid-template-columns: 0.75fr 1.25fr;
   }
 
-  .leader-card {
-    min-height: 350px;
+  .ceo-visual {
+    min-height: 460px;
+  }
+
+  .ceo-content {
+    padding: 40px 30px;
+  }
+
+  .education-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .education-card:nth-child(2) {
+    border-right: 0;
+  }
+
+  .education-card:nth-child(-n + 2) {
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+  }
+
+  .journey-timeline::before {
+    left: 115px;
+  }
+
+  .journey-item {
+    grid-template-columns: 90px 1fr;
+    gap: 50px;
+  }
+
+  .journey-marker {
+    left: 109px;
   }
 }
 
-/* Mobile */
-
-@media (max-width: 600px) {
+@media (max-width: 650px) {
   .leadership {
-    padding: 75px 22px;
+    padding: 75px 18px 45px;
   }
 
-  .leadership-heading {
-    display: block;
-    margin-bottom: 40px;
+  .leadership-heading,
+  .subsection-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 32px;
   }
 
   .leadership-heading h2 {
-    font-size: clamp(38px, 10vw, 52px);
+    font-size: 43px;
     letter-spacing: -2px;
   }
 
-  .leadership-heading > p {
-    margin-top: 20px;
+  .leadership-heading > p,
+  .subsection-heading > p {
+    font-size: 13px;
+  }
+
+  .ceo-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .ceo-visual {
+    min-height: 280px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+  }
+
+  .ceo-monogram {
+    width: 145px;
+    height: 145px;
+    font-size: 55px;
+  }
+
+  .ceo-visual::before {
+    width: 260px;
+    height: 260px;
+  }
+
+  .ceo-visual::after {
+    width: 200px;
+    height: 200px;
+  }
+
+  .ceo-visual-top,
+  .ceo-visual-bottom {
+    left: 18px;
+    right: 18px;
+  }
+
+  .ceo-content {
+    padding: 35px 24px;
+  }
+
+  .ceo-content h3 {
+    font-size: 42px;
+  }
+
+  .ceo-credentials {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .leadership-education,
+  .leadership-journey,
+  .team-section {
+    margin-top: 80px;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    min-height: auto;
+    padding: 22px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+  }
+
+  .education-card:last-child {
+    border-bottom: 0;
+  }
+
+  .education-card:nth-child(2) {
+    border-bottom: 1px solid rgba(201, 164, 92, 0.2);
+  }
+
+  .education-card h4 {
+    margin-top: 15px;
+  }
+
+  .journey-timeline::before {
+    left: 7px;
+  }
+
+  .journey-item {
+    display: block;
+    padding: 0 0 35px 30px;
+  }
+
+  .journey-marker {
+    left: 1px;
+  }
+
+  .journey-period {
+    margin-bottom: 12px;
+    font-size: 10px;
+  }
+
+  .journey-details h4 {
+    font-size: 19px;
+  }
+
+  .journey-details p {
     font-size: 12px;
   }
 
-  .leadership-grid {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-
-  .leader-card {
-    min-height: 330px;
-    padding: 22px;
-  }
-
-  .leader-initials {
-    width: 85px;
-    height: 85px;
-    font-size: 29px;
-  }
-
-  .leader-details h3 {
-    font-size: 26px;
+  .journey-aswe .journey-details {
+    padding: 18px;
   }
 
   .leadership-experience {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    margin-top: 55px;
-    padding: 28px 0;
-  }
-
-  .experience-label {
-    grid-column: auto;
+    margin-top: 45px;
+    padding: 38px 24px;
   }
 
   .leadership-experience h3 {
-    font-size: 27px;
+    font-size: 34px;
+    letter-spacing: -1px;
   }
 
-  .leadership-experience p {
-    font-size: 12px;
+  .team-carousel {
+    grid-auto-columns: minmax(245px, 82%);
   }
 
   .leadership-footer {
     flex-direction: column;
-    gap: 10px;
-    font-size: 7px;
+    gap: 12px;
+    margin-top: 55px;
+    font-size: 8px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .leader-card {
+  .team-card,
+  .ceo-journey-link {
     transition: none;
   }
+}
+
+
+
+
+
+/* =========================================
+   ASWE ORIGINAL BRAND THEME
+   Charcoal · Black · Metallic Gold
+========================================= */
+
+.leadership {
+  background: #101010;
+  color: #F5F1E8;
+}
+
+/* Headings and text */
+.leadership-heading h2,
+.subsection-heading h3,
+.ceo-content h3,
+.journey-details h4,
+.education-card h4,
+.team-card-details h4,
+.leadership-experience h3 {
+  color: #F5F1E8;
+}
+
+/* Gold typography */
+.leadership-eyebrow,
+.ceo-role,
+.ceo-designation,
+.education-number,
+.education-detail,
+.journey-period,
+.journey-details h5,
+.team-card-details > span {
+  color: #C9A45C;
+}
+
+/* Secondary text */
+.leadership-heading > p,
+.subsection-heading > p,
+.ceo-intro,
+.education-card p,
+.journey-details p,
+.leadership-experience p,
+.team-card-details p {
+  color: #A8A29A;
+}
+
+/* CEO feature */
+.ceo-feature {
+  background: #171717;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+}
+
+.ceo-visual {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(201, 164, 92, 0.10),
+      transparent 65%
+    ),
+    #111111;
+  border-right-color: rgba(201, 164, 92, 0.25);
+}
+
+.ceo-visual::before,
+.ceo-visual::after {
+  border-color: rgba(201, 164, 92, 0.17);
+}
+
+.ceo-monogram {
+  color: #C9A45C;
+  border-color: rgba(201, 164, 92, 0.65);
+  background: rgba(16, 16, 16, 0.8);
+  box-shadow: 0 0 70px rgba(201, 164, 92, 0.10);
+}
+
+/* Credentials */
+.ceo-credentials {
+  border-color: rgba(201, 164, 92, 0.25);
+}
+
+.ceo-credentials span {
+  color: #A8A29A;
+}
+
+.ceo-credentials strong {
+  color: #F5F1E8;
+}
+
+/* Gold links */
+.ceo-journey-link {
+  color: #C9A45C;
+  border-color: #C9A45C;
+}
+
+.ceo-journey-link:hover {
+  color: #E0BD75;
+}
+
+/* Education */
+.education-grid {
+  border-color: rgba(201, 164, 92, 0.3);
+}
+
+.education-card {
+  background: #171717;
+  border-color: rgba(201, 164, 92, 0.2);
+}
+
+.education-status {
+  color: #C9A45C;
+  border-color: rgba(201, 164, 92, 0.45);
+}
+
+/* Journey timeline */
+.journey-timeline::before {
+  background: linear-gradient(
+    to bottom,
+    rgba(201, 164, 92, 0.7),
+    rgba(201, 164, 92, 0.08)
+  );
+}
+
+.journey-marker {
+  background: #101010;
+  border-color: #C9A45C;
+}
+
+.journey-marker span {
+  background: #C9A45C;
+}
+
+.journey-details {
+  border-color: rgba(201, 164, 92, 0.17);
+}
+
+/* ASWE milestone */
+.journey-aswe .journey-details {
+  background: linear-gradient(
+    120deg,
+    rgba(201, 164, 92, 0.10),
+    rgba(23, 23, 23, 0.95)
+  );
+  border-color: rgba(201, 164, 92, 0.45);
+}
+
+.journey-aswe .journey-details h4 {
+  color: #E0BD75;
+}
+
+/* Experience statement */
+.leadership-experience {
+  background:
+    radial-gradient(
+      ellipse at 85% 50%,
+      rgba(201, 164, 92, 0.09),
+      transparent 55%
+    ),
+    #171717;
+  border-color: rgba(201, 164, 92, 0.35);
+}
+
+/* Team cards */
+.team-card {
+  background: #171717;
+  border-color: rgba(201, 164, 92, 0.25);
+}
+
+.team-card:hover {
+  border-color: #C9A45C;
+}
+
+.team-avatar {
+  background: #101010;
+  color: #C9A45C;
+  border-color: rgba(201, 164, 92, 0.55);
+}
+
+.team-scroll-hint span {
+  color: #C9A45C;
+}
+
+/* Footer */
+.leadership-footer {
+  border-color: rgba(201, 164, 92, 0.25);
+  color: #A8A29A;
+}
+
+/* Carousel scrollbar */
+.team-carousel {
+  scrollbar-color: #C9A45C #171717;
+}
+
+/* Mobile CEO divider */
+@media (max-width: 650px) {
+  .ceo-visual {
+    border-bottom-color: rgba(201, 164, 92, 0.25);
+  }
+}
+/* CEO photograph */
+.ceo-photo {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.ceo-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+/* Employee photographs */
+.team-avatar {
+  width: 100%;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #1a1a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+}
+
+.team-avatar span {
+  color: #c9a45c;
+  font-size: 36px;
+  font-weight: 600;
 }

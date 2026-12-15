@@ -294,13 +294,11 @@
 
 
 
-
-import React, { useState, useRef, useMemo, useEffect } from "react";
+import React, { useState, useRef, useMemo } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import "./Projects.css";
-import Arrow from "./Arrow";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
@@ -310,26 +308,26 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 // ==========================================
 
 const companyContacts = {
-  "Somerset Therapeutics": "",
-  "Wintac Limited": "",
-  "Mystical Biotech": "",
-  "Acebright Pharma": "",
-  "Wexford Laboratories": "",
-  "Eshwari Textile Processing": "",
-  "LM Power Blade India": "",
-  "TVS Sundaram Motors": "",
-  "NTTF": "",
-  "Tata Advanced Systems": "",
-  "Aakara Builders & Developers": "",
-  "Global Textiles": "",
-  "Manika Plastech": "",
-  "Ganga Cooker Factory": "",
-  "Rishiyanth Incorp": "",
-  "April 3rd Foods": "",
-  "Ra Organics": "",
-  "Malabar Housing & Charitable Trust": "",
+  "Somerset Therapeutics": "7829430002",
+  "Wintac Limited": "7829430002",
+  "Mystical Biotech": "9448295987",
+  "Acebright Pharma": "9740774668",
+  "Wexford Laboratories": "9980396508",
+  "Eshwari Textile Processing": "9945600239",
+  "LM Power Blade India": "9845312513",
+  "TVS Sundaram Motors": "9994453814",
+  "NTTF": "7795120502",
+  "Tata Advanced Systems": "7411052483",
+  "Aakara Builders & Developers": "9844069636",
+  "Global Textiles": "9841011455",
+  "Manika Plastech": "95855 3055",
+  "Ganga Cooker Factory": "9341224272",
+  "Rishiyanth Incorp": "7899254111",
+  "April 3rd Foods": " 87925 57471",
+  "Ra Organics": "97403 28822",
+  "Malabar Housing & Charitable Trust": "9341071742",
   "Sabhika Pharmaceuticals": "",
-  "Funworld & Resorts India": "",
+  "Funworld & Resorts India": "99009 90911",
 };
 
 // ==========================================
@@ -373,7 +371,100 @@ const projects = [
     sector: "Pharma",
     status: "Completed",
   },
+ {
+    name: "Effluent Treatment Plants + RO 400KLD",
+    client: "Somerset Therapeutics",
+    location: "Nelamangala, Bengaluru",
+    sector: "Pharma",
+    status: "Completed",
+  },
+    
 
+ {
+    name: "WHE (Waste Heat Evaporation) Plant",
+    client: "Somerset Therapeutics",
+    location: "Nelamangala, Bengaluru",
+    sector: "Pharma",
+    status: "Completed",
+  },
+ {
+    name: "Scrap Yard Utility Building",
+    client: "Somerset Therapeutics",
+    location: "Nelamangala, Bengaluru",
+    sector: "Pharma",
+    status: "Completed",
+  },
+
+ {
+    name: "Boiler Sheds",
+    client: "Somerset Therapeutics",
+    location: "Nelamangala, Bengaluru",
+    sector: "Pharma",
+    status: "Completed",
+  },
+
+ {
+    name: "Two Wheeler Parking",
+    client: "Somerset Therapeutics",
+    location: "Nelamangala, Bengaluru",
+    sector: "Pharma",
+    status: "Completed",
+  },
+
+
+  // LEISURE
+  {
+    name: "Waterpark and dormitory",
+    client: "Funworld & Resorts India",
+    location: "Mysuru",
+    sector: "Leisure",
+    status: "Ongoing",
+  },
+  {
+    name: "Aquarium, ETP and aquarium tanks, 32,000 sq ft",
+    client: "Funworld & Resorts India",
+    location: "TV Towers, Bengaluru",
+    sector: "Leisure",
+    status: "Completed",
+  },
+  {
+    name: "Water slides support building (PEB), 24,000 sq ft",
+    client: "Funworld & Resorts India",
+    location: "TV Towers, Bengaluru",
+    sector: "Leisure",
+    status: "Completed",
+  },
+  {
+    name: "Wave pool and filtration tanks, 18,000 sq ft",
+    client: "Funworld & Resorts India",
+    location: "TV Towers, Bengaluru",
+    sector: "Leisure",
+    status: "Completed",
+  },
+ {
+    name: "Quantum Paradise",
+    client: "Funworld & Resorts India",
+    location: "Mysuru",
+    sector: "Leisure",
+    status: "Completed",
+  },
+
+ {
+    name: "Mysore Water Park",
+    client: "Funworld & Resorts India",
+    location: "Mysuru",
+    sector: "Leisure",
+    status: "Completed",
+  },
+
+
+ {
+    name: "Upgradation Of Funworld",
+    client: "Funworld & Resorts India",
+    location: "Mysuru",
+    sector: "Leisure",
+    status: "Completed",
+  },
   // WATER
   {
     name: "Combined effluent treatment plant, 100 kLD",
@@ -390,7 +481,7 @@ const projects = [
     status: "Completed",
   },
   {
-    name: "Effluent treatment plant, 300 kLD",
+    name: "Effluent treatment plant, 600 kLD",
     client: "Eshwari Textile Processing",
     location: "Peenya, Bengaluru",
     sector: "Water",
@@ -503,35 +594,29 @@ const projects = [
     status: "Completed",
   },
 
-  // LEISURE
-  {
-    name: "Waterpark and dormitory",
+    // ONGOING 
+{
+    name: "Anand Leela",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
-    status: "Ongoing",
-  },
-  {
-    name: "Aquarium, ETP and aquarium tanks, 32,000 sq ft",
-    client: "Funworld & Resorts India",
-    location: "TV Towers, Bengaluru",
-    sector: "Leisure",
     status: "Completed",
   },
-  {
-    name: "Water slides support building (PEB), 24,000 sq ft",
-    client: "Funworld & Resorts India",
-    location: "TV Towers, Bengaluru",
-    sector: "Leisure",
-    status: "Completed",
-  },
-  {
-    name: "Wave pool and filtration tanks, 18,000 sq ft",
-    client: "Funworld & Resorts India",
-    location: "TV Towers, Bengaluru",
-    sector: "Leisure",
-    status: "Completed",
-  },
+    {
+	name: "Building",
+	client: "Sandhar AutoComponents",
+	location: "Bangaluru",
+	sector: "",
+	status: "Ongoing"
+    },
+
+    {
+	name: "Avinya",
+	client:  "To be filled",
+	location: "Bangaluru",
+	sector: "",
+	status: "Ongoing"
+    },
 ];
 
 // ==========================================
@@ -540,18 +625,16 @@ const projects = [
 
 const Projects = () => {
   const [activeStatus, setActiveStatus] = useState("Completed");
-  const [showAllCompanies, setShowAllCompanies] = useState(false);
-
   const sectionRef = useRef(null);
 
-  // Filter projects
+  // Filter projects by selected status
   const filteredProjects = useMemo(() => {
     return projects.filter(
       (project) => project.status === activeStatus
     );
   }, [activeStatus]);
 
-  // Group projects by company
+  // Group all filtered projects by company
   const groupedCompanies = useMemo(() => {
     const groups = {};
 
@@ -569,16 +652,6 @@ const Projects = () => {
       contact: companyContacts[name] || "",
     }));
   }, [filteredProjects]);
-
-  // Display first five or all companies
-  const visibleCompanies = showAllCompanies
-    ? groupedCompanies
-    : groupedCompanies.slice(0, 5);
-
-  // Reset view more when switching status
-  useEffect(() => {
-    setShowAllCompanies(false);
-  }, [activeStatus]);
 
   // ==========================================
   // HEADER ANIMATIONS
@@ -663,7 +736,7 @@ const Projects = () => {
     },
     {
       scope: sectionRef,
-      dependencies: [activeStatus, showAllCompanies],
+      dependencies: [activeStatus],
       revertOnUpdate: true,
     }
   );
@@ -730,13 +803,11 @@ const Projects = () => {
           <span>{activeStatus.toUpperCase()}</span>
         </div>
 
-        {/* COMPANY LIST */}
+        {/* ALL COMPANIES AND PROJECTS */}
 
         <div className="companies-list">
-
-          {visibleCompanies.length > 0 ? (
-            visibleCompanies.map((company, index) => (
-
+          {groupedCompanies.length > 0 ? (
+            groupedCompanies.map((company, index) => (
               <article
                 className="company-group"
                 key={company.name}
@@ -745,9 +816,7 @@ const Projects = () => {
                 {/* COMPANY HEADER */}
 
                 <div className="company-header">
-
                   <div className="company-identity">
-
                     <span className="company-index">
                       {String(index + 1).padStart(2, "0")}
                     </span>
@@ -762,7 +831,6 @@ const Projects = () => {
                           : "PROJECTS"}
                       </span>
                     </div>
-
                   </div>
 
                   {/* CONTACT */}
@@ -780,21 +848,17 @@ const Projects = () => {
                       </span>
                     )}
                   </div>
-
                 </div>
 
                 {/* PROJECTS ALWAYS OPEN */}
 
                 <div className="company-projects">
                   <div className="company-projects-inner">
-
                     {company.projects.map((project, projectIndex) => (
-
                       <article
                         className="company-project-row"
                         key={`${project.name}-${projectIndex}`}
                       >
-
                         <span className="nested-arrow">↳</span>
 
                         <span className="nested-index">
@@ -814,56 +878,19 @@ const Projects = () => {
                           <span>SECTOR</span>
                           <p>{project.sector}</p>
                         </div>
-
-                        
-
                       </article>
-
                     ))}
-
                   </div>
                 </div>
 
               </article>
-
             ))
           ) : (
             <div className="projects-empty">
               <p>No projects available in this category.</p>
             </div>
           )}
-
         </div>
-
-        {/* VIEW MORE / SHOW LESS */}
-
-        {groupedCompanies.length > 5 && (
-          <div className="projects-view-more">
-
-            <button
-              type="button"
-              onClick={() => setShowAllCompanies((prev) => !prev)}
-              aria-expanded={showAllCompanies}
-            >
-              {showAllCompanies ? "SHOW LESS" : "VIEW MORE"}
-
-              <span
-                className={`view-more-arrow ${
-                  showAllCompanies ? "rotated" : ""
-                }`}
-              >
-                ↓
-              </span>
-            </button>
-
-            <span className="view-more-count">
-              {showAllCompanies
-                ? "SHOWING ALL COMPANIES"
-                : `${groupedCompanies.length - 5} MORE COMPANIES`}
-            </span>
-
-          </div>
-        )}
 
         {/* FOOTER */}
 
@@ -878,3 +905,4 @@ const Projects = () => {
 };
 
 export default Projects;
+

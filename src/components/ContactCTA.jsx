@@ -60,7 +60,7 @@ const ContactCTA = () => {
                 copyToClipboard("+91 99645 61262", "phone")
               }
             >
-              {copied === "phone" ? "COPIED ✓" : "COPY ↗"}
+              {copied === "phone" ? "COPIED ✓" : "COPY"}
             </button>
           </div>
 
@@ -84,7 +84,7 @@ const ContactCTA = () => {
                 copyToClipboard("aswemailers@gmail.com", "email")
               }
             >
-              {copied === "email" ? "COPIED ✓" : "COPY ↗"}
+              {copied === "email" ? "COPIED ✓" : "COPY"}
             </button>
           </div>
 
@@ -102,7 +102,7 @@ const ContactCTA = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                asweconstrandengg.com
+                aswe.in.net
               </a>
             </div>
 
@@ -112,7 +112,7 @@ const ContactCTA = () => {
               target="_blank"
               rel="noopener noreferrer"
             >
-              VISIT SITE ↗
+              VISIT SITE 
             </a>
           </div>
 
