@@ -99,14 +99,14 @@ const teamMembers = [
     name: "Shambulingaiah K M",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/shambu_sir.png"
+    image: "/images/emp_images/shambu_sir.png"
   },
     {
     initials: "TM",
     name: "Arif Iqbal Chowdhary",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/arif_sir.png"
+    image: "/images/emp_images/arif_sir.png"
   },
 
   {
@@ -114,14 +114,14 @@ const teamMembers = [
     name: "Pradeep Kumar K",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/pradeep.jpeg"
+    image: "/images/emp_images/pradeep.jpeg"
   },
  {
     initials: "TM",
     name: "Poornesh C K",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/poornesh.png"
+    image: "/images/emp_images/poornesh.png"
   },
 
 
@@ -130,14 +130,14 @@ const teamMembers = [
     name: "Mohammed Illyas Aziz",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/azeez_zir.png"
+    image: "/images/emp_images/azeez_zir.png"
   },
  {
     initials: "TM",
     name: "Kallapa Ashok Ullagaddi",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/kallapa.jpeg"
+    image: "/images/emp_images/kallapa.jpeg"
   },
 
   {
@@ -145,35 +145,35 @@ const teamMembers = [
     name: "Ahmed Javed",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/javed.png"
+    image: "/images/emp_images/javed.png"
   },
  {
     initials: "TM",
     name: "Shaik Asrar Hussain",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/asrar.png"
+    image: "/images/emp_images/asrar.png"
   },
   {
     initials: "TM",
     name: "Rakesh K R",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/rakesh.png"
+    image: "/images/emp_images/rakesh.png"
   },
  {
     initials: "TM",
     name: "Manohar",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/manohar.png"
+    image: "/images/emp_images/manohar.png"
   },
  {
     initials: "TM",
     name: "Dakshith Gowda",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/dakshit.png"
+    image: "/images/emp_images/dakshit.png"
   },
 
   {
@@ -181,28 +181,28 @@ const teamMembers = [
     name: "Wasim Pasha",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/wasim.png"
+    image: "/images/emp_images/wasim.png"
   },
  {
     initials: "TM",
     name: "Mohammed Irfan",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/irfan.png"
+    image: "/images/emp_images/irfan.png"
   },
   {
     initials: "TM",
     name: "Rudramuni H R",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/rudramuni.png"
+    image: "/images/emp_images/rudramuni.png"
   },
   {
     initials: "TM",
     name: "Kiran Kumar",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/kiran.png"
+    image: "/images/emp_images/kiran.png"
   },
 
 
@@ -211,7 +211,7 @@ const teamMembers = [
     name: "Muthukarupan",
     role: "Accountant",
     experience: "Add experience",
-    image: "../../emp_images/muthu.png"
+    image: "/images/emp_images/muthu.png"
   },
 
 
@@ -221,7 +221,7 @@ const teamMembers = [
     name: "Khushbu Kumari",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/khushbu.png"
+    image: "/images/emp_images/khushbu.png"
   },
 
 
@@ -231,14 +231,14 @@ const teamMembers = [
     name: "MD Meraj",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/majid.png"
+    image: "/images/emp_images/majid.png"
   },
  {
     initials: "TM",
     name: "Anjinayya",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/anjaneya.png"
+    image: "/images/emp_images/anjaneya.png"
   },
 
 
@@ -248,7 +248,7 @@ const teamMembers = [
     name: "Pintu Kumar Pandey",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/pintu.png"
+    image: "/images/emp_images/pintu.png"
   },
 
 
@@ -257,7 +257,7 @@ const teamMembers = [
     name: "MD Majid",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/majid_new.png"
+    image: "/images/emp_images/majid_new.png"
   },
 
 
@@ -300,7 +300,7 @@ const Leadership = () => {
 
 <div className="ceo-photo">
   <img
-    src="../../emp_images/numan-ceo.png"
+    src="/images/emp_images/numan-ceo.png"
     alt="Neman Sharif M.M. - Founder and Managing Director"
   />
 </div>
