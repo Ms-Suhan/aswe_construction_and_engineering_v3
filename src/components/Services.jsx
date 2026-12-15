@@ -152,9 +152,9 @@ const services = [
 
     scope: (
       <>
-        Commercial Buildings, Industrial Buildings
+        RCC Framed Structures
         <br />
-	Amuzement Parks	
+	    Steel PEB Structures, Road Works, Site Developments.
 	</>
     ),
   },
@@ -178,7 +178,7 @@ const services = [
     category: "TESTING",
     title: "Structural Stability, Assesment & Feasability Study of Buildings",
     description:
-      "Asbuilt Drawings, NDT Testing, Rehablitation and Retro Fittings Solutions, Theoritical Analysis",
+      "Asbuilt Drawings, NDT Testing, Theoratical Analysis, Rehablitation and Retro Fittings Solutions",
     scope: (
       <>
         Structural Detailing
@@ -193,12 +193,10 @@ const services = [
     category: "ESTIMATE",
     title: "Estimation and costing",
     description:
-      "BOQs,Thrid Party Bill Verification (DPR), Valuation, Rate Analysis, Bar Bending Schedules and Tender Documents.",
+      "BOQs,Thrid Party Bill Verification, Rate Analysis, Bar Bending Schedules and Tender Documents Preprations.",
     scope: (
       <>
-        Bill of quantities
-        <br />
-        Rate analysis · BBS
+        Site Measurements, BIM Modeling, AI Integrations.
       </>
     ),
   },

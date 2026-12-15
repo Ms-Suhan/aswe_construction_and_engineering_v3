@@ -205,6 +205,14 @@ const teamMembers = [
     image: "/images/emp_images/kiran.png"
   },
 
+  {
+    initials: "MJ",
+    name: "Manoj V",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "/images/emp_images/manoj.png",
+  },
+
 
   {
     initials: "TM",
@@ -386,9 +394,7 @@ const Leadership = () => {
 </div>
 
                 <div className="team-card-details">
-                  <span>{member.role}</span>
                   <h4>{member.name}</h4>
-                  <p>{member.experience}</p>
                 </div>
               </article>
             ))}

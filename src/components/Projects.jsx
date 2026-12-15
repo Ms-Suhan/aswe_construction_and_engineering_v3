@@ -305,8 +305,8 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 // COMPANY CONTACT DETAILS
 const companyContacts = {
-  "Somerset Therapeutics": "Mr. Muruli : 7829430002",
-  "Wintac Limited": "Mr. Muruli : 7829430002",
+  "Somerset Therapeutics": " Venkat : 9972043144, Mr. Muruli : 7829430002",
+  "Wintac Limited": "Mr. Muruli : 7829430002, Venkat : 9972043144,",
   "Mystical Biotech": "Uday Kumar : 9448295987",
   "Acebright Pharma": "Mr. Suchinth : 9740774668",
   "Wexford Laboratories": "Mr. Surendra : 9980396508",
@@ -324,7 +324,7 @@ const companyContacts = {
   "Ra Organics": "Mr. Siddharth : 9740328822",
   "Malabar Housing & Charitable Trust": "Mr. Ziaulla : 9341071742",
   "Sabhika Pharmaceuticals": "",
-  "Funworld & Resorts India": "Mr. Sunny Sabharwal : 99009 90911",
+  "Funworld & Resorts India": "Mr. Sunny Sabharwal : 99009 90911, Shrenik : 8884413746, ",
 };
 
 // PROJECT DATA
@@ -352,7 +352,7 @@ const projects = [
     status: "Completed",
   },
   {
-    name: "Microbiology lab, 11,200 sq ft, with boiler and utility foundations",
+    name: "Microbiology lab with boiler and utility Buildings",
     client: "Wintac Limited",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
@@ -373,7 +373,7 @@ const projects = [
     status: "Completed",
   },
   {
-    name: "(Other) Scrap Yard Utility Building, Boiler Shed, Two Wheeler Parking",
+    name: "Other Buildings (Two Wheeler Parking, Boiler Shed, Utility Buildings, Scrap Yard)",
     client: "Somerset Therapeutics",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
@@ -382,7 +382,7 @@ const projects = [
 
   // LEISURE
   {
-    name: "Waterpark and dormitory",
+    name: "Mysore Waterpark, 4.5 Acre Development.",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
@@ -409,26 +409,14 @@ const projects = [
     sector: "Leisure",
     status: "Completed",
   },
-  {
-    name: "Quantum Paradise",
-    client: "Funworld & Resorts India",
-    location: "Mysuru",
-    sector: "Leisure",
-    status: "Completed",
-  },
-  {
-    name: "Mysore Water Park",
-    client: "Funworld & Resorts India",
-    location: "Mysuru",
-    sector: "Leisure",
-    status: "Completed",
-  },
+
+
   {
     name: "Upgradation Of Funworld",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
-    status: "Completed",
+    status: "Ongoing",
   },
 
   // WATER
@@ -562,16 +550,16 @@ const projects = [
 
   // ADDITIONAL PROJECT
   {
-    name: "Anand Leela",
+    name: "Anand Leela Water and Amuzment Park",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
-    status: "Completed",
+    status: "Ongoing",
   },
 
   // ONGOING
   {
-    name: "Building",
+    name: "",
     client: "Sandhar AutoComponents",
     location: "Bengaluru",
     sector: "",

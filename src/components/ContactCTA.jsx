@@ -48,10 +48,15 @@ const ContactCTA = () => {
               </span>
 
               <h3>Mr. Numan Sharif</h3>
-
+	<a href="tel:+919964561262">
+                (Office) 080-26562262
+              </a>
+	    <br/>
               <a href="tel:+919964561262">
                 +91 99645 61262
               </a>
+	    
+	
             </div>
 
             <button
@@ -73,15 +78,19 @@ const ContactCTA = () => {
 
               <h3>Write to us</h3>
 
-              <a href="mailto:aswemailers@gmail.com">
-                aswemailers@gmail.com
+              <a href="mailto: info@aswe.in.net">
+      
+		    info@aswe.in.net <br/>
+		    numanshariff@aswe.in.net 
+
+      
               </a>
             </div>
 
             <button
               type="button"
               onClick={() =>
-                copyToClipboard("aswemailers@gmail.com", "email")
+                copyToClipboard("numanshariff@aswe.in.net", "email")
               }
             >
               {copied === "email" ? "COPIED ✓" : "COPY"}
