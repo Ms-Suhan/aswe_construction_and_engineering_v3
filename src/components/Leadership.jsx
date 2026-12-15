@@ -87,7 +87,21 @@ const education = [
 ];
 
 const teamMembers = [
+    {
+	initials: "IR",
+	name: "Mohammed Irshad Ibraheem",
+	role: "Project Manager",
+	experience: "Add",
+	image: "../../emp_images/irshad_sir.png"
+    },
   {
+    initials: "SH",
+    name: "Shambulingaiah K M",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "../../emp_images/shambu_sir.png"
+  },
+    {
     initials: "TM",
     name: "Arif Iqbal Chowdhary",
     role: "PROJECT MANAGER",
@@ -97,20 +111,11 @@ const teamMembers = [
 
   {
     initials: "SH",
-    name: "Shambulingaiah K M",
+    name: "Pradeep Kumar K",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/shambu_sir.png"
+    image: "../../emp_images/pradeep.jpeg"
   },
-    {
-	initials: "IR",
-	name: "Mohammed Irshad Ibraheem",
-	role: "Project Manager",
-	experience: "Add",
-	image: "../../emp_images/irshad_sir.png"
-    },
-
-
  {
     initials: "TM",
     name: "Poornesh C K",
@@ -118,6 +123,23 @@ const teamMembers = [
     experience: "Add experience",
     image: "../../emp_images/poornesh.png"
   },
+
+
+  {
+    initials: "TM",
+    name: "Mohammed Illyas Aziz",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "../../emp_images/azeez_zir.png"
+  },
+ {
+    initials: "TM",
+    name: "Kallapa Ashok Ullagaddi",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "../../emp_images/kallapa.jpeg"
+  },
+
   {
     initials: "TM",
     name: "Ahmed Javed",
@@ -127,40 +149,24 @@ const teamMembers = [
   },
  {
     initials: "TM",
-    name: "Mohammed Irfan",
-    role: "PROJECT MANAGER",
-    experience: "Add experience",
-    image: "../../emp_images/irfan.png"
-  },
-
-  {
-    initials: "TM",
-    name: "Muthukarupan",
-    role: "Accountant",
-    experience: "Add experience",
-    image: "../../emp_images/muthu.png"
-  },
- {
-    initials: "TM",
     name: "Shaik Asrar Hussain",
     role: "PROJECT MANAGER",
     experience: "Add experience",
     image: "../../emp_images/asrar.png"
   },
-
   {
     initials: "TM",
-    name: "Rudramuni H R",
+    name: "Rakesh K R",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/rudramuni.png"
+    image: "../../emp_images/rakesh.png"
   },
-  {
+ {
     initials: "TM",
-    name: "Khushbu Kumari",
+    name: "Manohar",
     role: "PROJECT MANAGER",
     experience: "Add experience",
-    image: "../../emp_images/khushbu.png"
+    image: "../../emp_images/manohar.png"
   },
  {
     initials: "TM",
@@ -179,18 +185,53 @@ const teamMembers = [
   },
  {
     initials: "TM",
+    name: "Mohammed Irfan",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "../../emp_images/irfan.png"
+  },
+  {
+    initials: "TM",
+    name: "Rudramuni H R",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "../../emp_images/rudramuni.png"
+  },
+  {
+    initials: "TM",
+    name: "Kiran Kumar",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "../../emp_images/kiran.png"
+  },
+
+
+  {
+    initials: "TM",
+    name: "Muthukarupan",
+    role: "Accountant",
+    experience: "Add experience",
+    image: "../../emp_images/muthu.png"
+  },
+
+
+
+  {
+    initials: "TM",
+    name: "Khushbu Kumari",
+    role: "PROJECT MANAGER",
+    experience: "Add experience",
+    image: "../../emp_images/khushbu.png"
+  },
+
+
+
+ {
+    initials: "TM",
     name: "MD Meraj",
     role: "PROJECT MANAGER",
     experience: "Add experience",
     image: "../../emp_images/majid.png"
-  },
-
-  {
-    initials: "TM",
-    name: "Mohammed Illyas Aziz",
-    role: "PROJECT MANAGER",
-    experience: "Add experience",
-    image: "../../emp_images/azeez_zir.png"
   },
  {
     initials: "TM",
@@ -200,27 +241,7 @@ const teamMembers = [
     image: "../../emp_images/anjaneya.png"
   },
 
-  {
-    initials: "TM",
-    name: "Kiran Kumar",
-    role: "PROJECT MANAGER",
-    experience: "Add experience",
-    image: "../../emp_images/kiran.png"
-  },
-  {
-    initials: "TM",
-    name: "Rakesh K R",
-    role: "PROJECT MANAGER",
-    experience: "Add experience",
-    image: "../../emp_images/rakesh.png"
-  },
- {
-    initials: "TM",
-    name: "Kallapa Ashok Ullagaddi",
-    role: "PROJECT MANAGER",
-    experience: "Add experience",
-    image: "../../emp_images/kallapa.jpeg"
-  },
+
 
  {
     initials: "TM",
@@ -238,6 +259,9 @@ const teamMembers = [
     experience: "Add experience",
     image: "../../emp_images/majid_new.png"
   },
+
+
+
 
 ];
 

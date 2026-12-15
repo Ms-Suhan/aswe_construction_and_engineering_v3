@@ -294,6 +294,7 @@
 
 
 
+
 import React, { useState, useRef, useMemo } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -302,38 +303,31 @@ import "./Projects.css";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
-// ==========================================
 // COMPANY CONTACT DETAILS
-// Add actual contact numbers here.
-// ==========================================
-
 const companyContacts = {
-  "Somerset Therapeutics": "7829430002",
-  "Wintac Limited": "7829430002",
-  "Mystical Biotech": "9448295987",
-  "Acebright Pharma": "9740774668",
-  "Wexford Laboratories": "9980396508",
-  "Eshwari Textile Processing": "9945600239",
-  "LM Power Blade India": "9845312513",
-  "TVS Sundaram Motors": "9994453814",
-  "NTTF": "7795120502",
-  "Tata Advanced Systems": "7411052483",
-  "Aakara Builders & Developers": "9844069636",
-  "Global Textiles": "9841011455",
-  "Manika Plastech": "95855 3055",
-  "Ganga Cooker Factory": "9341224272",
+  "Somerset Therapeutics": "Mr. Muruli : 7829430002",
+  "Wintac Limited": "Mr. Muruli : 7829430002",
+  "Mystical Biotech": "Uday Kumar : 9448295987",
+  "Acebright Pharma": "Mr. Suchinth : 9740774668",
+  "Wexford Laboratories": "Mr. Surendra : 9980396508",
+  "Eshwari Textile Processing": "Gopal Shivanna: 9945600239",
+  "LM Power Blade India": "Mr. Mahadeva Murthy : 9845312513",
+  "TVS Sundaram Motors": "Mr. Pandian : 9994453814",
+  "NTTF": "Mr. Santhosh : 7795120502",
+  "Tata Advanced Systems": "Mr. Shivkumar Patil : 7411052483",
+  "Aakara Builders & Developers": "Arun Kumar : 9844069636",
+  "Global Textiles": "J Rama : 9841011455",
+  "Manika Plastech": "Niranjan Roa : 95855 3055",
+  "Ganga Cooker Factory": "Indermal Junkar : 9341224272",
   "Rishiyanth Incorp": "7899254111",
-  "April 3rd Foods": " 87925 57471",
-  "Ra Organics": "97403 28822",
-  "Malabar Housing & Charitable Trust": "9341071742",
+  "April 3rd Foods": "Kamalakannan : 87925 57471",
+  "Ra Organics": "Mr. Siddharth : 9740328822",
+  "Malabar Housing & Charitable Trust": "Mr. Ziaulla : 9341071742",
   "Sabhika Pharmaceuticals": "",
-  "Funworld & Resorts India": "99009 90911",
+  "Funworld & Resorts India": "Mr. Sunny Sabharwal : 99009 90911",
 };
 
-// ==========================================
 // PROJECT DATA
-// ==========================================
-
 const projects = [
   // PHARMA
   {
@@ -365,52 +359,26 @@ const projects = [
     status: "Completed",
   },
   {
-    name: "Pharma building",
+    name: "Pharma Production building",
     client: "Mystical Biotech",
     location: "Hoskote, KIADB",
     sector: "Pharma",
     status: "Completed",
   },
- {
-    name: "Effluent Treatment Plants + RO 400KLD",
+  {
+    name: "Effluent Treatment Plants, RO, WHE (Waste Heat Evaporation) plant",
     client: "Somerset Therapeutics",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
     status: "Completed",
   },
-    
-
- {
-    name: "WHE (Waste Heat Evaporation) Plant",
+  {
+    name: "(Other) Scrap Yard Utility Building, Boiler Shed, Two Wheeler Parking",
     client: "Somerset Therapeutics",
     location: "Nelamangala, Bengaluru",
     sector: "Pharma",
     status: "Completed",
   },
- {
-    name: "Scrap Yard Utility Building",
-    client: "Somerset Therapeutics",
-    location: "Nelamangala, Bengaluru",
-    sector: "Pharma",
-    status: "Completed",
-  },
-
- {
-    name: "Boiler Sheds",
-    client: "Somerset Therapeutics",
-    location: "Nelamangala, Bengaluru",
-    sector: "Pharma",
-    status: "Completed",
-  },
-
- {
-    name: "Two Wheeler Parking",
-    client: "Somerset Therapeutics",
-    location: "Nelamangala, Bengaluru",
-    sector: "Pharma",
-    status: "Completed",
-  },
-
 
   // LEISURE
   {
@@ -418,10 +386,10 @@ const projects = [
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
-    status: "Ongoing",
+    status: "Completed",
   },
   {
-    name: "Aquarium, ETP and aquarium tanks, 32,000 sq ft",
+    name: "Aquarium Paradise Building, ETP and aquarium tanks, 32,000 sq ft",
     client: "Funworld & Resorts India",
     location: "TV Towers, Bengaluru",
     sector: "Leisure",
@@ -441,30 +409,28 @@ const projects = [
     sector: "Leisure",
     status: "Completed",
   },
- {
+  {
     name: "Quantum Paradise",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
     status: "Completed",
   },
-
- {
+  {
     name: "Mysore Water Park",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
     status: "Completed",
   },
-
-
- {
+  {
     name: "Upgradation Of Funworld",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
     status: "Completed",
   },
+
   // WATER
   {
     name: "Combined effluent treatment plant, 100 kLD",
@@ -594,47 +560,41 @@ const projects = [
     status: "Completed",
   },
 
-    // ONGOING 
-{
+  // ADDITIONAL PROJECT
+  {
     name: "Anand Leela",
     client: "Funworld & Resorts India",
     location: "Mysuru",
     sector: "Leisure",
     status: "Completed",
   },
-    {
-	name: "Building",
-	client: "Sandhar AutoComponents",
-	location: "Bangaluru",
-	sector: "",
-	status: "Ongoing"
-    },
 
-    {
-	name: "Avinya",
-	client:  "To be filled",
-	location: "Bangaluru",
-	sector: "",
-	status: "Ongoing"
-    },
+  // ONGOING
+  {
+    name: "Building",
+    client: "Sandhar AutoComponents",
+    location: "Bengaluru",
+    sector: "",
+    status: "Ongoing",
+  },
+  {
+    name: "Avinya",
+    client: "To be filled",
+    location: "Bengaluru",
+    sector: "",
+    status: "Ongoing",
+  },
 ];
-
-// ==========================================
-// PROJECT COMPONENT
-// ==========================================
 
 const Projects = () => {
   const [activeStatus, setActiveStatus] = useState("Completed");
   const sectionRef = useRef(null);
 
-  // Filter projects by selected status
-  const filteredProjects = useMemo(() => {
-    return projects.filter(
-      (project) => project.status === activeStatus
-    );
-  }, [activeStatus]);
+  const filteredProjects = useMemo(
+    () => projects.filter((project) => project.status === activeStatus),
+    [activeStatus]
+  );
 
-  // Group all filtered projects by company
   const groupedCompanies = useMemo(() => {
     const groups = {};
 
@@ -642,7 +602,6 @@ const Projects = () => {
       if (!groups[project.client]) {
         groups[project.client] = [];
       }
-
       groups[project.client].push(project);
     });
 
@@ -653,54 +612,33 @@ const Projects = () => {
     }));
   }, [filteredProjects]);
 
-  // ==========================================
-  // HEADER ANIMATIONS
-  // ==========================================
-
+  // HEADER ANIMATION
+  // The filters are intentionally NOT animated by GSAP.
   useGSAP(
     () => {
       const mm = gsap.matchMedia();
 
-      mm.add(
-        "(prefers-reduced-motion: no-preference)",
-        () => {
-          gsap.from(".projects-header > *", {
-            y: 40,
-            opacity: 0,
-            duration: 0.9,
-            stagger: 0.15,
-            ease: "power3.out",
-            scrollTrigger: {
-              trigger: ".projects-header",
-              start: "top 85%",
-              toggleActions: "play none none reverse",
-            },
-          });
-
-          gsap.from(".projects-filters > *", {
-            y: 20,
-            opacity: 0,
-            duration: 0.5,
-            stagger: 0.1,
-            ease: "power2.out",
-            scrollTrigger: {
-              trigger: ".projects-filters",
-              start: "top 90%",
-              toggleActions: "play none none reverse",
-            },
-          });
-        }
-      );
+      mm.add("(prefers-reduced-motion: no-preference)", () => {
+        gsap.from(".projects-header > *", {
+          y: 40,
+          opacity: 0,
+          duration: 0.9,
+          stagger: 0.15,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: ".projects-header",
+            start: "top 85%",
+            toggleActions: "play none none reverse",
+          },
+        });
+      });
 
       return () => mm.revert();
     },
     { scope: sectionRef }
   );
 
-  // ==========================================
   // COMPANY ANIMATIONS
-  // ==========================================
-
   useGSAP(
     () => {
       const companies = gsap.utils.toArray(".company-group");
@@ -741,38 +679,25 @@ const Projects = () => {
     }
   );
 
-  // ==========================================
-  // RENDER
-  // ==========================================
-
   return (
-    <section
-      className="projects"
-      id="projects"
-      ref={sectionRef}
-    >
+    <section className="projects" id="projects" ref={sectionRef}>
       <div className="projects-container">
-
         {/* HEADER */}
-
         <div className="projects-header">
           <div>
             <span className="projects-eyebrow">
               KARNATAKA AND BEYOND
             </span>
-
             <h2>Project record.</h2>
           </div>
 
           <p>
-            A selection of our work across industrial,
-            commercial, pharmaceutical and infrastructure
-            projects.
+            A selection of our work across industrial, commercial,
+            pharmaceutical and infrastructure projects.
           </p>
         </div>
 
         {/* STATUS FILTERS */}
-
         <div
           className="projects-filters"
           role="group"
@@ -794,27 +719,16 @@ const Projects = () => {
         </div>
 
         {/* PROJECT COUNT */}
-
         <div className="projects-count">
-          <span>
-            SHOWING {filteredProjects.length} PROJECTS
-          </span>
-
+          <span>SHOWING {filteredProjects.length} PROJECTS</span>
           <span>{activeStatus.toUpperCase()}</span>
         </div>
 
         {/* ALL COMPANIES AND PROJECTS */}
-
         <div className="companies-list">
           {groupedCompanies.length > 0 ? (
             groupedCompanies.map((company, index) => (
-              <article
-                className="company-group"
-                key={company.name}
-              >
-
-                {/* COMPANY HEADER */}
-
+              <article className="company-group" key={company.name}>
                 <div className="company-header">
                   <div className="company-identity">
                     <span className="company-index">
@@ -823,7 +737,6 @@ const Projects = () => {
 
                     <div className="company-name-wrap">
                       <h3>{company.name}</h3>
-
                       <span className="company-project-count">
                         {company.projects.length}{" "}
                         {company.projects.length === 1
@@ -833,13 +746,11 @@ const Projects = () => {
                     </div>
                   </div>
 
-                  {/* CONTACT */}
-
                   <div className="company-contact">
                     <span>CONTACT</span>
 
                     {company.contact ? (
-                      <a href={`tel:${company.contact}`}>
+                      <a href={`tel:${company.contact.replace(/[^\d+]/g, "")}`}>
                         {company.contact}
                       </a>
                     ) : (
@@ -851,7 +762,6 @@ const Projects = () => {
                 </div>
 
                 {/* PROJECTS ALWAYS OPEN */}
-
                 <div className="company-projects">
                   <div className="company-projects-inner">
                     {company.projects.map((project, projectIndex) => (
@@ -876,13 +786,12 @@ const Projects = () => {
 
                         <div className="nested-project-sector">
                           <span>SECTOR</span>
-                          <p>{project.sector}</p>
+                          <p>{project.sector || "—"}</p>
                         </div>
                       </article>
                     ))}
                   </div>
                 </div>
-
               </article>
             ))
           ) : (
@@ -893,16 +802,13 @@ const Projects = () => {
         </div>
 
         {/* FOOTER */}
-
         <div className="projects-footer">
           <span>ASWE CONSTRUCTIONS & ENGINEERING LLP</span>
           <span>ENGINEERING · EXECUTION · DELIVERY</span>
         </div>
-
       </div>
     </section>
   );
 };
 
 export default Projects;
-

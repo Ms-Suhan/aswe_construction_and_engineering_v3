@@ -314,7 +314,7 @@ const Hero = () => {
           "Serving To{" "}
           <span className="golden">Grow.</span>{" "}
           Growing To{" "}
-          <span className="golden">Serve.</span>
+          <span className="golden">Serve.</span>"
         </h1>
 
         {/* Subtitle */}
