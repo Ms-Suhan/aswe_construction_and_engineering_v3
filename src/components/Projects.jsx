@@ -323,7 +323,7 @@ const companyContacts = {
   "April 3rd Foods": "Kamalakannan : 87925 57471",
   "Ra Organics": "Mr. Siddharth : 9740328822",
   "Malabar Housing & Charitable Trust": "Mr. Ziaulla : 9341071742",
-  "Sabhika Pharmaceuticals": "",
+  "Sabhika Pharmaceuticals": "Radha Krishna : 9986114459",
   "Funworld & Resorts India": "Mr. Sunny Sabharwal : 99009 90911, Shrenik : 8884413746, ",
 };
 
@@ -418,6 +418,51 @@ const projects = [
     sector: "Leisure",
     status: "Ongoing",
   },
+ {
+    name: "Low cost houses, 80 + 46 units",
+    client: "Malabar Housing & Charitable Trust",
+    location: "Padarayanapura, Bengaluru",
+    sector: "Housing",
+    status: "Completed",
+  },
+  {
+    name: "Low cost houses, 49 units",
+    client: "Malabar Housing & Charitable Trust",
+    location: "Padarayanapura, Bengaluru",
+    sector: "Housing",
+    status: "Completed",
+  },
+
+ {
+    name: "Industrial building, 75 x 90 ft, GF + mezzanine",
+    client: "Ganga Cooker Factory",
+    location: "Gerupalaya, Bengaluru",
+    sector: "Industrial",
+    status: "Completed",
+  },
+  {
+    name: "Industrial building",
+    client: "Rishiyanth Incorp",
+    location: "Vemgal, Kolar",
+    sector: "Industrial",
+    status: "Completed",
+  },
+  {
+    name: "Cold room and effluent plant",
+    client: "April 3rd Foods",
+    location: "Electronic City, Bengaluru",
+    sector: "Industrial",
+    status: "Completed",
+  },
+  // HEALTHCARE
+  {
+    name: "Operation theatre veterinary hospitals",
+    client: "Sabhika Pharmaceuticals",
+    location: "10 districts, Karnataka",
+    sector: "Healthcare",
+    status: "Completed",
+  },
+
 
   // WATER
   {
@@ -494,27 +539,7 @@ const projects = [
   },
 
   // INDUSTRIAL
-  {
-    name: "Industrial building, 75 x 90 ft, GF + mezzanine",
-    client: "Ganga Cooker Factory",
-    location: "Gerupalaya, Bengaluru",
-    sector: "Industrial",
-    status: "Completed",
-  },
-  {
-    name: "Industrial building",
-    client: "Rishiyanth Incorp",
-    location: "Vemgal, Kolar",
-    sector: "Industrial",
-    status: "Completed",
-  },
-  {
-    name: "Cold room and effluent plant",
-    client: "April 3rd Foods",
-    location: "Electronic City, Bengaluru",
-    sector: "Industrial",
-    status: "Completed",
-  },
+ 
   {
     name: "Mushroom manufacturing unit",
     client: "Ra Organics",
@@ -524,29 +549,8 @@ const projects = [
   },
 
   // HOUSING
-  {
-    name: "Low cost houses, 80 + 46 units",
-    client: "Malabar Housing & Charitable Trust",
-    location: "Padarayanapura, Bengaluru",
-    sector: "Housing",
-    status: "Completed",
-  },
-  {
-    name: "Low cost houses, 49 units",
-    client: "Malabar Housing & Charitable Trust",
-    location: "Padarayanapura, Bengaluru",
-    sector: "Housing",
-    status: "Completed",
-  },
+ 
 
-  // HEALTHCARE
-  {
-    name: "Operation theatre veterinary hospitals",
-    client: "Sabhika Pharmaceuticals",
-    location: "10 districts, Karnataka",
-    sector: "Healthcare",
-    status: "Completed",
-  },
 
   // ADDITIONAL PROJECT
   {
