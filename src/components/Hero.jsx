@@ -229,8 +229,8 @@ const Hero = () => {
           <span className="brand-divider"></span>
 
           <span className="brand-description">
-            CONSTRUCTION &<br />
-            ENGINEERING
+            CONSTRUCTIONS &<br />
+            ENGINEERING LLP.
           </span>
         </a>
 
