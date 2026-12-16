@@ -563,15 +563,15 @@ const projects = [
 
   // ONGOING
   {
-    name: "",
+    name: "Industrial Building",
     client: "Sandhar AutoComponents",
     location: "Bengaluru",
     sector: "",
     status: "Ongoing",
   },
   {
-    name: "Avinya",
-    client: "To be filled",
+    name: "Avinya Building",
+    client: "Avinya",
     location: "Bengaluru",
     sector: "",
     status: "Ongoing",

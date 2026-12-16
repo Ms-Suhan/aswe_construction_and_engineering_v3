@@ -98,7 +98,7 @@
   font-weight: 600;
   letter-spacing: 1.5px;
 
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255);
 }
 
 /* Main content */
@@ -126,7 +126,7 @@
   font-size: 12px;
   line-height: 1.8;
 
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255);
 }
 
 /* Technical scope */
@@ -136,7 +136,7 @@
   font-size: 10px;
   line-height: 2;
 
-  color: rgba(255, 255, 255, 0.48);
+  color: rgba(255, 255, 255);
 }
 
 /* Arrow */
@@ -321,5 +321,40 @@
   .service-category,
   .service-arrow {
     transition: none;
+  }
+}
+@media (min-width: 1200px) {
+  .services-container {
+    max-width: 1500px;
+  }
+
+  .services {
+    padding-left: clamp(60px, 6vw, 120px);
+    padding-right: clamp(60px, 6vw, 120px);
+  }
+
+  .services-intro {
+    font-size: 15px;
+  }
+
+  .service-item {
+    grid-template-columns: 60px 120px minmax(0, 1fr) 250px 30px;
+    padding: 42px 15px;
+  }
+
+  .service-category {
+    font-size: 11px;
+  }
+
+  .service-main h3 {
+    font-size: 28px;
+  }
+
+  .service-main p {
+    font-size: 14px;
+  }
+
+  .service-scope {
+    font-size: 12px;
   }
 }

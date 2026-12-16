@@ -1,5 +1,3 @@
-
-
 import React from "react";
 import "./Clients.css";
 
@@ -122,3 +120,5 @@ const Clients = () => {
 };
 
 export default Clients;
+
+

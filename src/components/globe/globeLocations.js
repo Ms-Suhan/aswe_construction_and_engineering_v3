@@ -11,6 +11,6 @@
 //   color         optional: pin + text color for this city, e.g. "#f97316"
 
 export const globeLocations = [
-  { id: "udaipur", name: "Udaipur", label: "200+ people", lat: 24.5854, lng: 73.7125, labelPosition: "left" },
-  { id: "bengaluru", name: "Bengaluru", label: "100+ people", lat: 12.9716, lng: 77.5946, labelPosition: "right" },
+  { id: "udaipur", name: "Udaipur", label: "130+ people", lat: 24.5854, lng: 73.7125, labelPosition: "left" },
+  { id: "bengaluru", name: "Bengaluru", label: "200+ people", lat: 12.9716, lng: 77.5946, labelPosition: "right" },
 ];

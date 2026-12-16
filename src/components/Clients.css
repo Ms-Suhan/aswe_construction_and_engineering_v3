@@ -196,3 +196,25 @@
     mask-image: none;
   }
 }
+
+
+@media (min-width: 1200px) {
+  .clients-container {
+    width: 90%;
+    max-width: 1500px;
+  }
+
+  .clients-heading p {
+    font-size: 16px;
+  }
+
+  .client-logo-card {
+    flex-basis: 220px;
+    width: 220px;
+    min-height: 120px;
+  }
+
+  .clients-track {
+    gap: 45px;
+  }
+}
