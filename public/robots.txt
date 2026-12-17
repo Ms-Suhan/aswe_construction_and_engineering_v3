@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asweconstrandengg.com/sitemap.xml
+Sitemap: https://aswe.in.net/sitemap.xml
