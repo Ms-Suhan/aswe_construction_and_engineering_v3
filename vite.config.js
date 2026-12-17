@@ -14,7 +14,8 @@ export default defineConfig({
       prerenderScript: '/src/prerender.jsx',
       additionalPrerenderRoutes: ['/'], // add extra routes here
     }),
-
+{ name: "force-exit", apply: "build", enforce: "post",
+    closeBundle() { setTimeout(() => process.exit(0), 100); } }
       
        ],
 })
